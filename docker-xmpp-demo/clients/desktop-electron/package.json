@@ -1,0 +1,15 @@
+{
+  "name": "xmpp-desktop-electron",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Converse.js desktop wrapper via Electron",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "start:dev": "cross-env DESKTOP_WEB_URL=http://localhost:8088 electron ."
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3",
+    "electron": "^31.3.1"
+  }
+}

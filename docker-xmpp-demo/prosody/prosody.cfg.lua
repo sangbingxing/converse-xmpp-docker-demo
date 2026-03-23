@@ -32,7 +32,9 @@ allow_registration = false
 c2s_require_encryption = false
 s2s_require_encryption = false
 consider_bosh_secure = false
-authentication = "internal_hashed"
+authentication = "internal_plain"
+c2s_mechanisms = { "PLAIN" }
+allow_unencrypted_plain_auth = true
 storage = "internal"
 archive_expires_after = "7d"
 

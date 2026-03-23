@@ -36,7 +36,7 @@ local function send_paused(to_jid)
 end
 
 local function schedule_stream(to_jid, original_text)
-    local full_reply = "我已收到：" .. original_text .. "。这是机器人流式回复演示，可用于对接大模型 Token Stream。"
+    local full_reply = "Stream demo reply from bot. This response is sent chunk by chunk."
     local chunks = split_stream_chunks(full_reply, 10)
 
     send_composing(to_jid)

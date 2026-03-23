@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>XMPP 本地联调（Converse.js）</title>
+    <link rel="stylesheet" href="https://cdn.conversejs.org/dist/converse.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/converse.js@latest/dist/converse.min.css" />
+    <link rel="stylesheet" href="https://unpkg.com/converse.js@latest/dist/converse.min.css" />
+    <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+    <header class="topbar">
+        <h1>Converse.js + Prosody 本地验证环境</h1>
+        <div class="tips">
+            <span>账号：`alice@chat.localhost / alice123`、`bob@chat.localhost / bob123`</span>
+            <span>机器人：`bot@chat.localhost / bot123`（会动态提示 + 流式回复）</span>
+            <span>群聊：`lobby@conference.chat.localhost`</span>
+        </div>
+    </header>
+
+    <div id="conversejs"></div>
+    <div id="stream-indicator" class="stream-indicator hidden">机器人正在回复<span class="dots"></span></div>
+
+    <script>
+        function loadScriptWithFallback(urls) {
+            return new Promise((resolve, reject) => {
+                const tryLoad = (index) => {
+                    if (index >= urls.length) {
+                        reject(new Error('All script sources failed'));
+                        return;
+                    }
+                    const script = document.createElement('script');
+                    script.src = urls[index];
+                    script.async = true;
+                    script.onload = () => resolve(urls[index]);
+                    script.onerror = () => tryLoad(index + 1);
+                    document.head.appendChild(script);
+                };
+                tryLoad(0);
+            });
+        }
+
+        async function bootstrapConverse() {
+            await loadScriptWithFallback([
+                'https://cdn.conversejs.org/dist/converse.min.js',
+                'https://cdn.jsdelivr.net/npm/converse.js@latest/dist/converse.min.js',
+                'https://unpkg.com/converse.js@latest/dist/converse.min.js',
+            ]);
+
+            if (!window.converse) {
+                throw new Error('Converse script did not initialize');
+            }
+
+            const host = (window.location.hostname || 'localhost').trim();
+            const userAgent = window.navigator.userAgent || '';
+            const isAndroidWebView = /Android/i.test(userAgent) && /\bwv\b/i.test(userAgent);
+            const useEmulatorHost = isAndroidWebView && (host === 'localhost' || host === '127.0.0.1');
+            const xmppHost = useEmulatorHost ? '10.0.2.2' : (host === '127.0.0.1' ? 'localhost' : host);
+
+            const initOptions = {
+                root: document.getElementById('conversejs'),
+                singleton: false,
+                view_mode: 'fullscreen',
+                loglevel: 'debug',
+                locale: 'zh',
+                show_send_button: true,
+                authentication: 'login',
+                auto_login: false,
+                discover_connection_methods: false,
+                bosh_service_url: `http://${xmppHost}:15280/http-bind`,
+                jid: 'alice@chat.localhost',
+                password: 'alice123',
+                show_controlbox_by_default: true,
+                allow_non_roster_messaging: true,
+                auto_join_rooms: ['lobby@conference.chat.localhost'],
+                muc_domain: 'conference.chat.localhost'
+            };
+
+            window.converse.initialize(initOptions);
+        }
+
+        bootstrapConverse().catch((error) => {
+            const hint = document.createElement('div');
+            hint.style.cssText = 'padding:12px 16px;color:#fff;background:#b42318;position:fixed;top:0;left:0;right:0;z-index:10000';
+            hint.textContent = `Converse 资源加载失败：${error.message}`;
+            document.body.appendChild(hint);
+            console.error(error);
+        });
+    </script>
+    <script src="./stream-ui.js"></script>
+</body>
+</html>

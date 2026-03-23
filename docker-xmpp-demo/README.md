@@ -56,3 +56,20 @@ docker compose up -d --build
 
 1. 页面初始化自动加入 `lobby@conference.chat.localhost`
 2. 多账号进入后可直接在群聊里互发消息
+
+## 手机端 App 与桌面客户端
+
+已在 `clients/` 下落地两套封装：
+
+- `clients/mobile-capacitor`：手机端 App（Android/iOS）
+- `clients/desktop-electron`：桌面客户端（Windows/macOS/Linux）
+
+请先确保本环境启动：
+
+```bash
+docker compose up -d
+```
+
+然后查看：
+
+`clients/README.md`

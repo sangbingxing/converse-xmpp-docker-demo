@@ -36,6 +36,10 @@ body {
     font-size: 13px;
 }
 
+#conversejs {
+    height: calc(100vh - 78px);
+}
+
 .stream-indicator.hidden {
     display: none;
 }
@@ -44,6 +48,7 @@ body {
     content: '';
     animation: dots 1.2s infinite;
 }
+
 
 @keyframes dots {
     0% {

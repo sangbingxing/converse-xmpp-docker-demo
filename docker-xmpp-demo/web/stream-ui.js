@@ -16,11 +16,12 @@
         }, 4000);
     }
 
-    function checkLatestMessageText() {
+    function checkMessageTexts() {
         const items = document.querySelectorAll('.chat-msg__text');
         if (!items.length) {
             return;
         }
+
         const latest = items[items.length - 1];
         const text = (latest.textContent || '').trim();
         if (text.startsWith('[stream]') || text.startsWith('[stream_done]')) {
@@ -31,7 +32,7 @@
         }
     }
 
-    const observer = new MutationObserver(checkLatestMessageText);
+    const observer = new MutationObserver(checkMessageTexts);
     observer.observe(document.body, {
         childList: true,
         subtree: true,
