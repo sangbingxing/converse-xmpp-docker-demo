@@ -1,6 +1,9 @@
 admins = {}
 plugin_paths = { "/modules" }
 
+local public_host = os.getenv("PUBLIC_HOST") or "localhost"
+local public_port = os.getenv("PUBLIC_PORT") or "15280"
+
 modules_enabled = {
     "roster";
     "saslauth";
@@ -40,7 +43,7 @@ archive_expires_after = "7d"
 
 http_ports = { 5280 }
 http_interfaces = { "0.0.0.0" }
-http_host = "localhost"
+http_host = public_host
 
 cross_domain_bosh = true
 cross_domain_websocket = true
@@ -61,5 +64,5 @@ Component "conference.chat.localhost" "muc"
     muc_room_default_public = true
 
 Component "upload.chat.localhost" "http_upload"
-    http_external_url = "http://localhost:15280"
+    http_external_url = "http://" .. public_host .. ":" .. public_port
     http_upload_file_size_limit = 10485760

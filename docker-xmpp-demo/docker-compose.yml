@@ -20,6 +20,8 @@ services:
       - PASSWORD=alice123
       - XMPP_TEST_USER2=bob
       - XMPP_TEST_PASS2=bob123
+      - PUBLIC_HOST=${PUBLIC_HOST:-localhost}
+      - PUBLIC_PORT=${PUBLIC_PORT:-15280}
     ports:
       - "15222:5222"
       - "15280:5280"

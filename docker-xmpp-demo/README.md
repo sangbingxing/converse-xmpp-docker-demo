@@ -13,6 +13,30 @@
 docker compose up -d --build
 ```
 
+### 手机可访问图片（重要）
+
+若需要在手机 App / 手机浏览器打开上传图片，必须把 `PUBLIC_HOST` 设为你电脑的局域网 IP（不要用 `localhost`）。
+
+你也可以先复制模板：
+
+```bash
+cp .env.example .env
+```
+
+Windows 示例（PowerShell）：
+
+```powershell
+$env:PUBLIC_HOST="192.168.1.50"
+$env:PUBLIC_PORT="15280"
+docker compose up -d --force-recreate prosody
+```
+
+然后上传图片后得到的链接将是：
+
+`http://192.168.1.50:15280/upload/...`
+
+手机和电脑在同一局域网即可访问。
+
 > 首次启动会运行一次性容器 `prosody-init-bot` 注册机器人账号，状态为 `Exited (0)` 属于正常现象。
 
 ## 访问
