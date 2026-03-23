@@ -1,0 +1,41 @@
+services:
+  prosody-init-bot:
+    image: converse-lab-prosody:latest
+    container_name: xmpp-prosody-init-bot
+    depends_on:
+      - prosody
+    volumes:
+      - ./prosody/prosody.cfg.lua:/etc/prosody/prosody.cfg.lua:ro
+      - prosody-data:/var/lib/prosody
+    command: ["register", "bot", "chat.localhost", "bot123"]
+    restart: "no"
+
+  prosody:
+    image: converse-lab-prosody:latest
+    container_name: xmpp-prosody
+    restart: unless-stopped
+    environment:
+      - DOMAIN=chat.localhost
+      - LOCAL=alice
+      - PASSWORD=alice123
+      - XMPP_TEST_USER2=bob
+      - XMPP_TEST_PASS2=bob123
+    ports:
+      - "15222:5222"
+      - "15280:5280"
+    volumes:
+      - ./prosody/prosody.cfg.lua:/etc/prosody/prosody.cfg.lua:ro
+      - ./prosody/modules:/modules:ro
+      - prosody-data:/var/lib/prosody
+
+  web:
+    image: nginx:alpine
+    container_name: xmpp-converse-web
+    restart: unless-stopped
+    ports:
+      - "8088:80"
+    volumes:
+      - ./web:/usr/share/nginx/html:ro
+
+volumes:
+  prosody-data:

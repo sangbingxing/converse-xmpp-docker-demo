@@ -1,0 +1,4023 @@
+# Italian translations for Converse.js package.
+# Copyright (C) 2013 Jan-Carel Brand
+# This file is distributed under the same license as the Converse.js package.
+# JC Brand <jc@opkode.com>, 2013.
+# Camaran <camaran@gmail.com>, 2016.
+# Albano Battistella <albanobattistella@gmail.com>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Converse.js 0.4\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-02-16 09:03+0200\n"
+"PO-Revision-Date: 2025-12-28 17:17+0200\n"
+"Last-Translator: albanobattistella <albanobattistella@gmail.com>\n"
+"Language-Team: Italian <https://hosted.weblate.org/projects/conversejs/"
+"translations/it/>\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.15-dev\n"
+"domain: converse\n"
+"lang: it\n"
+"plural_forms: nplurals=2; plural=(n != 1);\n"
+
+#: dist/converse-no-dependencies.js:35408
+msgid "A timeout occurred"
+msgstr "Errore di timeout"
+
+#: dist/converse-no-dependencies.js:35980
+msgid "You are blocked from sending messages."
+msgstr "Non ti è permesso inviare messaggi."
+
+#: dist/converse-no-dependencies.js:36664
+msgid "Timeout Error"
+msgstr "Errore di Tempo Scaduto"
+
+#: dist/converse-no-dependencies.js:36665
+msgid ""
+"The server did not return your bookmarks within the allowed time. You can "
+"reload the page to request them again."
+msgstr ""
+"Il server non ha consegnato i tuoi segnalibri entro il tempo consentito. "
+"Puoi ricaricare la pagina e richiederli ancora."
+
+#: dist/converse-no-dependencies.js:38266
+#, javascript-format
+msgid "%1$s has gone offline"
+msgstr "%1$s si è disconnesso"
+
+#: dist/converse-no-dependencies.js:38268
+#: dist/converse-no-dependencies.js:47491
+#: dist/converse-no-dependencies.js:61448
+#, javascript-format
+msgid "%1$s has gone away"
+msgstr "%1$s si è allontanato"
+
+#: dist/converse-no-dependencies.js:38270
+#, javascript-format
+msgid "%1$s is busy"
+msgstr "%1$s è occupato"
+
+#: dist/converse-no-dependencies.js:38272
+#, javascript-format
+msgid "%1$s is online"
+msgstr "%1$s è in linea"
+
+#: dist/converse-no-dependencies.js:41338
+msgid "Smileys and emotions"
+msgstr "Faccine ed emoji"
+
+#: dist/converse-no-dependencies.js:41339
+msgid "People"
+msgstr "Persone"
+
+#: dist/converse-no-dependencies.js:41340
+msgid "Activities"
+msgstr "Attività"
+
+#: dist/converse-no-dependencies.js:41341
+msgid "Travel"
+msgstr "Viaggi"
+
+#: dist/converse-no-dependencies.js:41342
+msgid "Objects"
+msgstr "Oggetti"
+
+#: dist/converse-no-dependencies.js:41343
+msgid "Animals and nature"
+msgstr "Animali e natura"
+
+#: dist/converse-no-dependencies.js:41344
+msgid "Food and drink"
+msgstr "Cibo e bevande"
+
+#: dist/converse-no-dependencies.js:41345
+msgid "Symbols"
+msgstr "Simboli"
+
+#: dist/converse-no-dependencies.js:41346
+msgid "Flags"
+msgstr "Bandiere"
+
+#: dist/converse-no-dependencies.js:41347
+msgid "Stickers"
+msgstr "Adesivi"
+
+#: dist/converse-no-dependencies.js:42378
+msgid "Timeout while trying to fetch archived messages."
+msgstr "Tempo scaduto tentando di raccogliere i messaggi archiviati."
+
+#: dist/converse-no-dependencies.js:45080
+#: dist/converse-no-dependencies.js:62419
+msgid "You're not allowed to retract your message."
+msgstr "Non ti è permesso di ritrattare il tuo messaggio."
+
+#: dist/converse-no-dependencies.js:45082
+msgid ""
+"Your retraction was not delivered because you're not present in the "
+"groupchat."
+msgstr ""
+"Ritrattazione non consegnata perchè non partecipi alla conversazione di "
+"gruppo."
+
+#: dist/converse-no-dependencies.js:45084
+#: dist/converse-no-dependencies.js:62421
+msgid "Sorry, an error occurred while trying to retract your message."
+msgstr ""
+"Spiacente, si è verificato un errore tentando di ritrattare il tuo messaggio."
+
+#: dist/converse-no-dependencies.js:45089
+msgid "Your message was not delivered because you weren't allowed to send it."
+msgstr ""
+"Il tuo messaggio non è stato spedito perchè non ti è permesso inviare "
+"messaggi."
+
+#: dist/converse-no-dependencies.js:45091
+msgid ""
+"Your message was not delivered because you're not present in the groupchat."
+msgstr ""
+"Il tuo messaggio non è stato spedito perchè non partecipi alla conversazione "
+"di gruppo."
+
+#: dist/converse-no-dependencies.js:45093
+#: dist/converse-no-dependencies.js:62428
+msgid "Sorry, an error occurred while trying to send your message."
+msgstr ""
+"Spiacente, si è verificato un errore tentando di inviare il tuo messaggio."
+
+#: dist/converse-no-dependencies.js:45434
+msgid "A timeout happened while trying to retract your message."
+msgstr ""
+"Si è verificato un timeout durante il tentativo di ritirare il messaggio."
+
+#: dist/converse-no-dependencies.js:46220
+msgid "Sorry, an error happened while running the command."
+msgstr "Scusa, si è verificato un errore durante l'esecuzione del comando."
+
+#: dist/converse-no-dependencies.js:46220
+#: dist/converse-no-dependencies.js:123227
+msgid "Check your browser's developer console for details."
+msgstr "Controlla la console per sviluppatori del tuo browser per dettagli."
+
+#: dist/converse-no-dependencies.js:46240
+#: dist/converse-no-dependencies.js:46258
+msgid "Error: couldn't find a groupchat participant based on your arguments"
+msgstr ""
+"Errore: non è stato possibile trovare un partecipante alla conversazione di "
+"gruppo con gli argomenti forniti"
+
+#: dist/converse-no-dependencies.js:46248
+msgid "Error: found multiple groupchat participant based on your arguments"
+msgstr ""
+"Errore: trovati più partecipanti alla conversazione di gruppo con gli "
+"argomenti forniti"
+
+#: dist/converse-no-dependencies.js:46273
+#, javascript-format
+msgid ""
+"Error: the \"%1$s\" command takes two arguments, the user's nickname and "
+"optionally a reason."
+msgstr ""
+"Errore: il comando \"%1$s\" richiede due argomenti, il soprannome "
+"dell'utente e opzionalmente una motivazione."
+
+#: dist/converse-no-dependencies.js:46358
+msgid ""
+"Forbidden: you do not have the necessary affiliation in order to do that."
+msgstr "Non consentito: non hai l'affiliazione necessaria per fare questo."
+
+#: dist/converse-no-dependencies.js:46389
+msgid "Forbidden: you do not have the necessary role in order to do that."
+msgstr "Non consentito: non hai il ruolo necessario per fare questo."
+
+#: dist/converse-no-dependencies.js:46738
+msgid "You're not allowed to register yourself in this groupchat."
+msgstr "Non ti è permesso registrarti in questa conversazione di gruppo."
+
+#: dist/converse-no-dependencies.js:46740
+msgid ""
+"You're not allowed to register in this groupchat because it's members-only."
+msgstr ""
+"Non ti è permesso registrarti in questa conversazione di gruppo perchè è per "
+"soli membri."
+
+#: dist/converse-no-dependencies.js:47074
+#, javascript-format
+msgid "Topic set by %1$s"
+msgstr "Argomento impostato da %1$s"
+
+#: dist/converse-no-dependencies.js:47074
+#, javascript-format
+msgid "Topic cleared by %1$s"
+msgstr "Argomento rimosso da %1$s"
+
+#: dist/converse-no-dependencies.js:47487
+#: dist/converse-no-dependencies.js:61444
+#, javascript-format
+msgid "%1$s is typing"
+msgstr "%1$s sta scrivendo"
+
+#: dist/converse-no-dependencies.js:47489
+#: dist/converse-no-dependencies.js:61446
+#, javascript-format
+msgid "%1$s has stopped typing"
+msgstr "%1$s ha smesso di scrivere"
+
+#: dist/converse-no-dependencies.js:47493
+#, javascript-format
+msgid "%1$s has entered the groupchat"
+msgstr "%1$s è entrato nella conversazione di gruppo"
+
+#: dist/converse-no-dependencies.js:47495
+#, javascript-format
+msgid "%1$s has left the groupchat"
+msgstr "%1$s ha lasciato la conversazione di gruppo"
+
+#: dist/converse-no-dependencies.js:47497
+#, javascript-format
+msgid "%1$s is now a moderator"
+msgstr "%1$s ora è un moderatore"
+
+#: dist/converse-no-dependencies.js:47499
+#, javascript-format
+msgid "%1$s is no longer a moderator"
+msgstr "%1$s non è più un moderatore"
+
+#: dist/converse-no-dependencies.js:47501
+#, javascript-format
+msgid "%1$s has been given a voice"
+msgstr "%1$s ora può scrivere nella conversazione"
+
+#: dist/converse-no-dependencies.js:47503
+#, javascript-format
+msgid "%1$s has been muted"
+msgstr "%1$s è stato silenziato"
+
+#: dist/converse-no-dependencies.js:47511
+#, javascript-format
+msgid "%1$s and %2$s"
+msgstr "%1$s e %2$s"
+
+#: dist/converse-no-dependencies.js:47514
+#, javascript-format
+msgid "%1$s are typing"
+msgstr "%1$s stanno scrivendo"
+
+#: dist/converse-no-dependencies.js:47516
+#, javascript-format
+msgid "%1$s have stopped typing"
+msgstr "%1$s hanno smesso di scrivere"
+
+#: dist/converse-no-dependencies.js:47518
+#, javascript-format
+msgid "%1$s have gone away"
+msgstr "%1$s si sono allontanati"
+
+#: dist/converse-no-dependencies.js:47520
+#, javascript-format
+msgid "%1$s have entered the groupchat"
+msgstr "%1$s sono entrati nella conversazione di gruppo"
+
+#: dist/converse-no-dependencies.js:47522
+#, javascript-format
+msgid "%1$s have left the groupchat"
+msgstr "%1$s hanno abbandonato la conversazione di gruppo"
+
+#: dist/converse-no-dependencies.js:47524
+#, javascript-format
+msgid "%1$s are now moderators"
+msgstr "%1$s ora sono moderatori"
+
+#: dist/converse-no-dependencies.js:47526
+#, javascript-format
+msgid "%1$s are no longer moderators"
+msgstr "%1$s non sono più moderatori"
+
+#: dist/converse-no-dependencies.js:47528
+#, javascript-format
+msgid "%1$s have been given voices"
+msgstr "%1$s ora possono scrivere nella conversazione"
+
+#: dist/converse-no-dependencies.js:47530
+#, javascript-format
+msgid "%1$s have been muted"
+msgstr "%1$s sono stati silenziati"
+
+#: dist/converse-no-dependencies.js:47880
+#, javascript-format
+msgid "%1$s has been banned by %2$s"
+msgstr "%1$s è stato bannato da %2$s"
+
+#: dist/converse-no-dependencies.js:47880
+#, javascript-format
+msgid "%1$s has been banned"
+msgstr "%1$s è stato bannato"
+
+#: dist/converse-no-dependencies.js:47882
+#, javascript-format
+msgid "%1$s's nickname has changed"
+msgstr "%1$s nickname è cambiato"
+
+#: dist/converse-no-dependencies.js:47884
+#, javascript-format
+msgid "%1$s has been kicked out by %2$s"
+msgstr "%1$s è stato espulso da %2$s"
+
+#: dist/converse-no-dependencies.js:47884
+#, javascript-format
+msgid "%1$s has been kicked out"
+msgstr "%1$s è stato espulso"
+
+#: dist/converse-no-dependencies.js:47886
+#, javascript-format
+msgid "%1$s has been removed because of an affiliation change"
+msgstr "%1$s è stato rimosso a causa di un cambio di affiliazione"
+
+#: dist/converse-no-dependencies.js:47888
+#, javascript-format
+msgid "%1$s has been removed for not being a member"
+msgstr "%1$s è stato rimosso in quanto non membro"
+
+#: dist/converse-no-dependencies.js:47911
+#, javascript-format
+msgid "%1$s is no longer an admin of this groupchat"
+msgstr "%1$s non è più un amministratore di questa conversazione di gruppo"
+
+#: dist/converse-no-dependencies.js:47916
+#, javascript-format
+msgid "%1$s is no longer an owner of this groupchat"
+msgstr "%1$s non è più un proprietario di questa conversazione di gruppo"
+
+#: dist/converse-no-dependencies.js:47921
+#, javascript-format
+msgid "%1$s is no longer banned from this groupchat"
+msgstr "%1$s non è più bandito da questa conversazione di gruppo"
+
+#: dist/converse-no-dependencies.js:47927
+#, javascript-format
+msgid "%1$s is no longer a member of this groupchat"
+msgstr "%1$s non è più un membro di questa conversazione di gruppo"
+
+#: dist/converse-no-dependencies.js:47933
+#, javascript-format
+msgid "%1$s is now a member of this groupchat"
+msgstr "%1$s ora è un membro di questa conversazione di gruppo"
+
+#: dist/converse-no-dependencies.js:47939
+#, javascript-format
+msgid "%1$s is now an %2$s of this groupchat"
+msgstr "%1$s ora è un %2$s di questa conversazione di gruppo"
+
+#: dist/converse-no-dependencies.js:48065
+msgid ""
+"The nickname you chose is reserved or currently in use, please choose a "
+"different one."
+msgstr ""
+"Il soprannome che hai scelto è riservato o attualmente in uso, per favore "
+"scegline uno diverso."
+
+#: dist/converse-no-dependencies.js:48091
+msgid "Password incorrect"
+msgstr "Password non corretta"
+
+#: dist/converse-no-dependencies.js:48098
+msgid "You are not on the member list of this groupchat."
+msgstr "Non sei sulla lista dei membri di questa conversazione di gruppo."
+
+#: dist/converse-no-dependencies.js:48106
+msgid "You are not allowed to create new groupchats."
+msgstr "Non ti è permesso creare nuove conversazioni di gruppo."
+
+#: dist/converse-no-dependencies.js:48109
+msgid "Your nickname doesn't conform to this groupchat's policies."
+msgstr ""
+"Il tuo soprannome non è conforme alle regole di questa conversazione di "
+"gruppo."
+
+#: dist/converse-no-dependencies.js:48124
+msgid "This groupchat does not (yet) exist."
+msgstr "Questa conversazione di gruppo non esiste (per ora)."
+
+#: dist/converse-no-dependencies.js:48127
+msgid "This groupchat has reached its maximum number of participants."
+msgstr ""
+"Questa conversazione di gruppo ha raggiunto il limite massimo di "
+"partecipanti."
+
+#: dist/converse-no-dependencies.js:48130
+msgid "Remote server not found"
+msgstr "Server remoto non trovato"
+
+#: dist/converse-no-dependencies.js:48133
+msgid "You're not allowed to enter this groupchat"
+msgstr "Non ti è permesso entrare in questa conversazione di gruppo"
+
+#: dist/converse-no-dependencies.js:48136
+msgid "An error happened while trying to enter this groupchat"
+msgstr ""
+"Si è verificato un errore durante l'accesso a questa conversazione di gruppo"
+
+#: dist/converse-no-dependencies.js:49580
+msgid "This groupchat is not anonymous"
+msgstr "Questa conversazione di gruppo non è anonima"
+
+#: dist/converse-no-dependencies.js:49581
+msgid "This groupchat now shows unavailable members"
+msgstr "Questa conversazione di gruppo ora mostra membri non disponibili"
+
+#: dist/converse-no-dependencies.js:49582
+msgid "This groupchat does not show unavailable members"
+msgstr "Questa conversazione di gruppo non mostra i membri non disponibili"
+
+#: dist/converse-no-dependencies.js:49583
+msgid "The groupchat configuration has changed"
+msgstr "La configurazione della conversazione di gruppo è cambiata"
+
+#: dist/converse-no-dependencies.js:49584
+msgid "Groupchat logging is now enabled"
+msgstr "La registrazione della conversazione di gruppo ora è abilitata"
+
+#: dist/converse-no-dependencies.js:49585
+msgid "Groupchat logging is now disabled"
+msgstr "La registrazione della conversazione di gruppo ora è disabilitata"
+
+#: dist/converse-no-dependencies.js:49586
+msgid "This groupchat is now no longer anonymous"
+msgstr "Questa conversazione di gruppo ora non è più anonima"
+
+#: dist/converse-no-dependencies.js:49587
+msgid "This groupchat is now semi-anonymous"
+msgstr "Questa conversazione di gruppo ora è semi-anonima"
+
+#: dist/converse-no-dependencies.js:49588
+msgid "This groupchat is now fully-anonymous"
+msgstr "Questa conversazione di gruppo ora è completamente anonima"
+
+#: dist/converse-no-dependencies.js:49589
+msgid "A new groupchat has been created"
+msgstr "Una nuova conversazione di gruppo è stata creata"
+
+#. XXX: Note the triple underscore function and not double underscore.
+#: dist/converse-no-dependencies.js:49591
+#, javascript-format
+msgid "Your nickname has been automatically set to %1$s"
+msgstr "Il tuo soprannome è stato impostato automaticamente come %1$s"
+
+#: dist/converse-no-dependencies.js:49592
+msgid "You have been banned from this groupchat"
+msgstr "Sei stato bandito da questa conversazione di gruppo"
+
+#. XXX: Note the triple underscore function and not double underscore.
+#: dist/converse-no-dependencies.js:49594
+#, javascript-format
+msgid "Your nickname has been changed to %1$s"
+msgstr "Il tuo nickname è stato cambiato come %1$s"
+
+#: dist/converse-no-dependencies.js:49595
+msgid "You have been kicked from this groupchat"
+msgstr "Sei stato espulso da questa conversazione di gruppo"
+
+#: dist/converse-no-dependencies.js:49596
+msgid ""
+"You have been removed from this groupchat because of an affiliation change"
+msgstr ""
+"Sei stato rimosso da questa conversazione di gruppo a causa di un cambio di "
+"affiliazione"
+
+#: dist/converse-no-dependencies.js:49597
+msgid ""
+"You have been removed from this groupchat because it has changed to members-"
+"only and you're not a member"
+msgstr ""
+"Sei stato rimosso da questa chat di gruppo perché è diventata riservata ai "
+"soli membri e tu non ne sei più membro"
+
+#: dist/converse-no-dependencies.js:49598
+msgid ""
+"You have been removed from this groupchat because the service hosting it is "
+"being shut down"
+msgstr ""
+"Sei stato rimosso da questa conversazione di gruppo perchè il servizio di "
+"host è in fase di spegnimento"
+
+#: dist/converse-no-dependencies.js:49599
+msgid "You have exited this groupchat due to a technical problem"
+msgstr "Sei uscito da questa conversazione di gruppo per un problema tecnico"
+
+#: dist/converse-no-dependencies.js:51026
+msgid "Sorry, could not decrypt a received OMEMO message due to an error."
+msgstr ""
+"Spiacente, impossibile decifrare un messaggio OMEMO ricevuto a causa di un "
+"errore."
+
+#: dist/converse-no-dependencies.js:51052
+msgid ""
+"Sorry, could not decrypt a received OMEMO message because we don't have the "
+"XMPP address for that user."
+msgstr ""
+"Spiacenti, non è stato possibile decifrare un messaggio OMEMO ricevuto "
+"perché non abbiamo l'indirizzo XMPP di quell'utente."
+
+#: dist/converse-no-dependencies.js:52458
+#, javascript-format
+msgid ""
+"Sorry, we're unable to send an encrypted message because %1$s requires you "
+"to be subscribed to their presence in order to see their OMEMO information"
+msgstr ""
+"Scusa, non siamo in grado di inviare un messaggio criptato perchè %1$s "
+"richiede che tu sottoscriva il suo stato di presenza in modo da visualizzare "
+"le sue informazioni OMEMO"
+
+#: dist/converse-no-dependencies.js:52460
+#, javascript-format
+msgid ""
+"Sorry, we're unable to send an encrypted message because the remote server "
+"for %1$s could not be found"
+msgstr ""
+"Scusa, non siamo in grado di inviare un messaggio criptato perchè il server "
+"remoto per %1$s non può essere trovato"
+
+#: dist/converse-no-dependencies.js:52462
+msgid "Unable to send an encrypted message due to an unexpected error."
+msgstr ""
+"Non siamo in grado di inviare un messaggio criptato a causa di un errore "
+"inaspettato."
+
+#: dist/converse-no-dependencies.js:52465
+#: dist/converse-no-dependencies.js:52467
+#: dist/converse-no-dependencies.js:94215
+#: dist/converse-no-dependencies.js:94219
+#: dist/converse-no-dependencies.js:94324
+#: dist/converse-no-dependencies.js:99468
+#: dist/converse-no-dependencies.js:99609
+#: dist/converse-no-dependencies.js:99674
+#: dist/converse-no-dependencies.js:109180
+#: dist/converse-no-dependencies.js:119694
+#: dist/converse-no-dependencies.js:119704
+#: dist/converse-no-dependencies.js:123228
+#: dist/converse-no-dependencies.js:128754
+#: dist/converse-no-dependencies.js:132527
+msgid "Error"
+msgstr "Errore"
+
+#: dist/converse-no-dependencies.js:52643
+msgid ""
+"Sorry, no devices found to which we can send an OMEMO encrypted message."
+msgstr ""
+"Scusa, nessun dispositivo trovato al quale possiamo inviare un messaggio "
+"criptato OMEMO."
+
+#: dist/converse-no-dependencies.js:52915
+msgid ""
+"This is an OMEMO encrypted message which your client doesn’t seem to "
+"support. Find more information on https://conversations.im/omemo"
+msgstr ""
+"Questo è un messaggio criptato OMEMO che il tuo client non sembra "
+"supportare. Trova più informazioni su https://conversations.im/omemo"
+
+#: dist/converse-no-dependencies.js:53017
+#, javascript-format
+msgid ""
+"%1$s doesn't appear to have a client that supports OMEMO. Encrypted chat "
+"will no longer be possible in this grouchat."
+msgstr ""
+"%1$s non sembra abbia un client che supporta OMEMO. Non sembra sia possibile "
+"avere una conversazione criptata in questa conversazione di gruppo."
+
+#: dist/converse-no-dependencies.js:54486
+#, javascript-format
+msgid "Sorry, an error occurred while trying to add %1$s as a contact."
+msgstr ""
+"Spiacenti, si è verificato un errore durante il tentativo di aggiungere %1$s "
+"come contatto."
+
+#: dist/converse-no-dependencies.js:54754
+msgid "This client does not allow presence subscriptions"
+msgstr "Questo client non consente sottoscrizioni di presenza"
+
+#: dist/converse-no-dependencies.js:55001
+msgid "Unsaved contacts"
+msgstr "Contatti non salvati"
+
+#: dist/converse-no-dependencies.js:55002
+msgid "My contacts"
+msgstr "I miei contatti"
+
+#: dist/converse-no-dependencies.js:55003
+msgid "Pending contacts"
+msgstr "Contatti in attesa"
+
+#: dist/converse-no-dependencies.js:55004
+msgid "Contact requests"
+msgstr "Richieste di contatto"
+
+#: dist/converse-no-dependencies.js:55005
+msgid "Ungrouped"
+msgstr "Senza Gruppo"
+
+#: dist/converse-no-dependencies.js:55006
+#: dist/converse-no-dependencies.js:102154
+msgid "New messages"
+msgstr "Nuovi messaggi"
+
+#: dist/converse-no-dependencies.js:56312
+msgid "me"
+msgstr "me"
+
+#: dist/converse-no-dependencies.js:59378
+msgid "Could not automatically determine a connection URL"
+msgstr "Impossibile determinare automaticamente un URL di connessione"
+
+#: dist/converse-no-dependencies.js:59714
+#: dist/converse-no-dependencies.js:59770
+msgid "An error occurred while connecting to the chat server."
+msgstr "Si è verificato un errore durante la connessione al server."
+
+#: dist/converse-no-dependencies.js:59777
+msgid "Your XMPP address and/or password is incorrect. Please try again."
+msgstr "Il tuo indirizzo XMPP e/o la tua password sono sbagliati. Riprova."
+
+#: dist/converse-no-dependencies.js:59786
+#, javascript-format
+msgid "We could not connect to %1$s, is your XMPP address correct?"
+msgstr ""
+"Non siamo riusciti a connetterci a %1$s, il tuo indirizzo XMPP è corretto?"
+
+#: dist/converse-no-dependencies.js:59788
+msgid "The XMPP server rejected the connection because of a policy violation"
+msgstr ""
+"Il server XMPP ha rifiutato la connessione a causa di una violazione della "
+"policy"
+
+#: dist/converse-no-dependencies.js:59790
+msgid "The XMPP server did not offer a supported authentication mechanism"
+msgstr ""
+"Il server XMPP non ha offerto un meccanismo di autenticazione supportato"
+
+#: dist/converse-no-dependencies.js:60933
+msgid "Undecryptable OMEMO message"
+msgstr "Messaggio OMEMO non decifrabile"
+
+#: dist/converse-no-dependencies.js:61023
+msgid "Sorry, could not determine upload URL."
+msgstr "Spiacente, impossibile determinare l'URL di caricamento."
+
+#: dist/converse-no-dependencies.js:61040
+msgid "Sorry, could not determine file upload URL."
+msgstr "Spiacente, impossibile determinare l'URL di caricamento del file."
+
+#: dist/converse-no-dependencies.js:61116
+#, javascript-format
+msgid ""
+"Sorry, could not successfully upload your file. Your server’s response: "
+"\"%1$s\""
+msgstr ""
+"Spiacenti, non è stato possibile caricare correttamente il file. Risposta "
+"del server: \"%1$s\""
+
+#: dist/converse-no-dependencies.js:61118
+msgid "Sorry, could not successfully upload your file."
+msgstr "Spiacenti, non è stato possibile caricare correttamente il file."
+
+#: dist/converse-no-dependencies.js:61830
+#: dist/converse-no-dependencies.js:61848
+msgid "Sorry, looks like file upload is not supported by your server."
+msgstr ""
+"Spiacente, sembra che il caricamento dei file non sia supportato dal tuo "
+"server."
+
+#: dist/converse-no-dependencies.js:61879
+#, javascript-format
+msgid ""
+"The size of your file, %1$s, exceeds the maximum allowed by your server."
+msgstr ""
+"La dimensione del file, %1$s, supera il massimo consentito dal tuo server."
+
+#: dist/converse-no-dependencies.js:61879
+#, javascript-format
+msgid ""
+"The size of your file, %1$s, exceeds the maximum allowed by your server, "
+"which is %2$s."
+msgstr ""
+"La dimensione del tuo file, %1$s, supera il massimo consentito dal tuo "
+"server, che è %2$s."
+
+#: dist/converse-no-dependencies.js:62426
+msgid "You're not allowed to send a message."
+msgstr "Non ti è permesso inviare un messaggio."
+
+#: dist/converse-no-dependencies.js:77853
+msgid "Menu"
+msgstr "Menu"
+
+#: dist/converse-no-dependencies.js:78243
+msgid "Click to set a new picture"
+msgstr "Clicca per impostare una nuova immagine"
+
+#: dist/converse-no-dependencies.js:78244
+msgid "Clear picture"
+msgstr "Cancella immagine"
+
+#: dist/converse-no-dependencies.js:79235
+msgid "Older versions"
+msgstr "Versioni precedenti"
+
+#: dist/converse-no-dependencies.js:79237
+msgid "No older versions found"
+msgstr "Nessuna versione precedente trovata"
+
+#: dist/converse-no-dependencies.js:79237
+msgid "Current version"
+msgstr "Versione corrente"
+
+#: dist/converse-no-dependencies.js:80549
+#: dist/converse-no-dependencies.js:120162
+msgid "Offline"
+msgstr "Non in linea"
+
+#: dist/converse-no-dependencies.js:80550
+msgid "Unavailable"
+msgstr "Non disponibile"
+
+#: dist/converse-no-dependencies.js:80551
+#: dist/converse-no-dependencies.js:120161
+msgid "Extended Away"
+msgstr "Lontano da molto tempo"
+
+#. *
+#. * @param {import('../modals/profile').default} el
+#.
+#. ESM default export
+#: dist/converse-no-dependencies.js:80552
+#: dist/converse-no-dependencies.js:120160
+#: dist/converse-no-dependencies.js:126679
+msgid "Away"
+msgstr "Assente"
+
+#: dist/converse-no-dependencies.js:80553
+msgid "Do not disturb"
+msgstr "Non disturbare"
+
+#: dist/converse-no-dependencies.js:80554
+#: dist/converse-no-dependencies.js:120158
+msgid "Chatty"
+msgstr "Chiaccherone"
+
+#: dist/converse-no-dependencies.js:80555
+#: dist/converse-no-dependencies.js:120157
+#: dist/converse-no-dependencies.js:126681
+msgid "Online"
+msgstr "In linea"
+
+#: dist/converse-no-dependencies.js:82410
+#: dist/converse-no-dependencies.js:82411
+#: dist/converse-no-dependencies.js:86037
+#: dist/converse-no-dependencies.js:108032
+#: dist/converse-no-dependencies.js:114477
+msgid "Close"
+msgstr "Chiudi"
+
+#: dist/converse-no-dependencies.js:83244
+#: dist/converse-no-dependencies.js:90198
+#: dist/converse-no-dependencies.js:94133
+#: dist/converse-no-dependencies.js:94179
+#: dist/converse-no-dependencies.js:94252
+#: dist/converse-no-dependencies.js:94289
+#: dist/converse-no-dependencies.js:99432
+#: dist/converse-no-dependencies.js:99572
+#: dist/converse-no-dependencies.js:108280
+#: dist/converse-no-dependencies.js:124625
+#: dist/converse-no-dependencies.js:127490
+#: dist/converse-no-dependencies.js:132561
+#: dist/converse-no-dependencies.js:137093
+msgid "Confirm"
+msgstr "Conferma"
+
+#: dist/converse-no-dependencies.js:83244
+#: dist/converse-no-dependencies.js:88055
+#: dist/converse-no-dependencies.js:133655
+msgid "Cancel"
+msgstr "Annulla"
+
+#: dist/converse-no-dependencies.js:86037
+msgid "Converse logo"
+msgstr "Logo Converse"
+
+#: dist/converse-no-dependencies.js:88028
+msgid "Execute"
+msgstr "Esegui"
+
+#: dist/converse-no-dependencies.js:88029
+msgid "Previous"
+msgstr "Indietro"
+
+#: dist/converse-no-dependencies.js:88030
+msgid "Next"
+msgstr "Successivo"
+
+#: dist/converse-no-dependencies.js:88031
+msgid "Complete"
+msgstr "Fine"
+
+#: dist/converse-no-dependencies.js:88320
+#, javascript-format
+msgid "The profile picture of %1$s"
+msgstr "L'immagine del profilo di %1$s"
+
+#: dist/converse-no-dependencies.js:88531
+msgid "Add to Contacts"
+msgstr "Aggiungi ai Contatti"
+
+#: dist/converse-no-dependencies.js:88545
+#: dist/converse-no-dependencies.js:100573
+#: dist/converse-no-dependencies.js:118048
+#: dist/converse-no-dependencies.js:124551
+#: dist/converse-no-dependencies.js:126912
+#: dist/converse-no-dependencies.js:135320
+msgid "Nickname"
+msgstr "Soprannome"
+
+#: dist/converse-no-dependencies.js:88545
+#: dist/converse-no-dependencies.js:90654
+#: dist/converse-no-dependencies.js:100570
+#: dist/converse-no-dependencies.js:111350
+#: dist/converse-no-dependencies.js:118748
+#: dist/converse-no-dependencies.js:126911
+#: dist/converse-no-dependencies.js:138721
+#: dist/converse-no-dependencies.js:139168
+#: dist/converse-no-dependencies.js:139554
+msgid "XMPP Address"
+msgstr "Indirizzo XMPP"
+
+#. ESM default export
+#: dist/converse-no-dependencies.js:88545
+#: dist/converse-no-dependencies.js:89092
+msgid "Affiliation"
+msgstr "Affiliazione"
+
+#: dist/converse-no-dependencies.js:88547
+#: dist/converse-no-dependencies.js:89096
+#: dist/converse-no-dependencies.js:100574
+#: dist/converse-no-dependencies.js:126913
+msgid "Role"
+msgstr "Ruolo"
+
+#: dist/converse-no-dependencies.js:88549
+msgid "Hats"
+msgstr "Cappelli"
+
+#: dist/converse-no-dependencies.js:88549
+msgid "Occupant Id"
+msgstr "ID occupante"
+
+#: dist/converse-no-dependencies.js:88663
+#: dist/converse-no-dependencies.js:89374
+msgid "Affiliation changed"
+msgstr "Affiliazione cambiata"
+
+#: dist/converse-no-dependencies.js:88666
+msgid "role changed"
+msgstr "ruolo cambiato"
+
+#: dist/converse-no-dependencies.js:89054
+msgid ""
+"Moderators are privileged users who can change the roles of other users "
+"(except those with admin or owner affiliations."
+msgstr ""
+"I moderatori sono utenti privilegiati che possono cambiare i ruoli di altri "
+"utenti (ad eccezione degli amministratori o dei possessori di affiliazioni)."
+
+#: dist/converse-no-dependencies.js:89056
+msgid "The default role, implies that you can read and write messages."
+msgstr ""
+"Il ruolo predefinito, implica che tu possa leggere e scrivere messaggi."
+
+#: dist/converse-no-dependencies.js:89058
+msgid ""
+"Visitors aren't allowed to write messages in a moderated multi-user chat."
+msgstr ""
+"Ai visitatori non è consentito di scrivere messaggi in una conversazione "
+"multi utente moderata."
+
+#: dist/converse-no-dependencies.js:89063
+msgid ""
+"Owner is the highest affiliation. Owners can modify roles and affiliations "
+"of all other users."
+msgstr ""
+"Proprietario è la più alta affiliazione. I proprietari possono modificare "
+"ruoli e affiliazioni di tutti gli altri utenti."
+
+#: dist/converse-no-dependencies.js:89065
+msgid ""
+"Admin is the 2nd highest affiliation. Admins can modify roles and "
+"affiliations of all other users except owners."
+msgstr ""
+"Amministratore è la seconda più alta affiliazione. Gli amministratori "
+"possono modificare ruoli e affiliazioni di tutti gli altri utenti ad "
+"eccezione dei proprietari."
+
+#: dist/converse-no-dependencies.js:89067
+msgid "To ban a user, you give them the affiliation of \"outcast\"."
+msgstr "Per bandire un utente, puoi assegnare l'affiliazione di \"escluso\"."
+
+#: dist/converse-no-dependencies.js:89093
+msgid "No users with that affiliation found."
+msgstr "Nessun utente con quell'affiliazione trovato."
+
+#: dist/converse-no-dependencies.js:89094
+msgid "No users with that role found."
+msgstr "Nessun utente con quel ruolo trovato."
+
+#: dist/converse-no-dependencies.js:89095
+msgid "Type here to filter the search results"
+msgstr "Scrivi qui per filtrare i risultati della ricerca"
+
+#: dist/converse-no-dependencies.js:89097
+msgid "Show users"
+msgstr "Mostra utenti"
+
+#: dist/converse-no-dependencies.js:89098
+msgid ""
+"Roles are assigned to users to grant or deny them certain abilities in a "
+"multi-user chat. They're assigned either explicitly or implicitly as part of "
+"an affiliation. A role that's not due to an affiliation, is only valid for "
+"the duration of the user's session."
+msgstr ""
+"I ruoli sono assegnati agli utenti e permettono o negano certe funzionalità "
+"nelle conversazioni multi utente. Sono assegnati sia esplicitamente che "
+"implicitamente come parte di un'affiliazione. Un ruolo che non è dato per "
+"affiliazione è valido solo per la sessione corrente dell'utente."
+
+#: dist/converse-no-dependencies.js:89099
+msgid ""
+"An affiliation is a long-lived entitlement which typically implies a certain "
+"role and which grants privileges and responsibilities. For example admins "
+"and owners automatically have the moderator role."
+msgstr ""
+"Un'affiliazione è un diritto permanente che tipicamente implica un certo "
+"ruolo che garantisce privilegi e responsabilità. Per esempio amministratori "
+"e proprietari automaticamente hanno il ruolo di moderatore."
+
+#: dist/converse-no-dependencies.js:89379
+msgid "Role changed"
+msgstr "Ruolo cambiato"
+
+#. eslint-disable-line class-methods-use-this
+#: dist/converse-no-dependencies.js:89820
+msgid "Moderator Tools"
+msgstr "Strumenti di Moderazione"
+
+#: dist/converse-no-dependencies.js:90146
+#: dist/converse-no-dependencies.js:90148
+msgid "Invitation to a groupchat"
+msgstr "Invito a una chat di gruppo"
+
+#: dist/converse-no-dependencies.js:90146
+#, javascript-format
+msgid "%1$s has invited you to join the groupchat \"%2$s\""
+msgstr "%1$s ti ha invitato a unirti alla chat di gruppo \"%2$s\""
+
+#: dist/converse-no-dependencies.js:90148
+#, javascript-format
+msgid ""
+"%1$s has invited you to join the groupchat \"%2$s\", and left the following "
+"reason: \"%3$s\""
+msgstr ""
+"%1$s ti ha invitato a unirti alla chat di gruppo \"%2$s\" e ha lasciato il "
+"seguente motivo: \"%3$s\""
+
+#: dist/converse-no-dependencies.js:90167
+msgid "Are you sure you want to destroy this groupchat?"
+msgstr "Vuoi veramente distruggere questa conversazione di gruppo?"
+
+#: dist/converse-no-dependencies.js:90172
+msgid "Please enter the XMPP address of this groupchat to confirm"
+msgstr ""
+"Per favore inserisci l'indirizzo XMPP di questa conversazione per confermare"
+
+#: dist/converse-no-dependencies.js:90174
+#: dist/converse-no-dependencies.js:138716
+msgid "name@example.org"
+msgstr "nome@esempio.org"
+
+#: dist/converse-no-dependencies.js:90179
+msgid "Optional reason for destroying this groupchat"
+msgstr "Motivo facoltativo per distruggere questa conversazione"
+
+#: dist/converse-no-dependencies.js:90180
+#: dist/converse-no-dependencies.js:116944
+#: dist/converse-no-dependencies.js:117363
+msgid "Reason"
+msgstr "Motivazione"
+
+#: dist/converse-no-dependencies.js:90184
+msgid "Optional XMPP address for a new groupchat that replaces this one"
+msgstr ""
+"Indirizzo XMPP facoltativo per la nuova conversazione che sostituisce questa"
+
+#: dist/converse-no-dependencies.js:90185
+msgid "replacement@example.org"
+msgstr "sostituto@esempio.org"
+
+#: dist/converse-no-dependencies.js:90371
+msgid ""
+"Couldn't find a participant with that nickname. They might have left the "
+"groupchat."
+msgstr ""
+"Nessun partecipante trovato con quel nick. Potrebbe aver abbandonato la "
+"conversazione."
+
+#. e.g. Your nickname is "coolguy69"
+#: dist/converse-no-dependencies.js:90507
+#, javascript-format
+msgid "Your nickname is \"%1$s\""
+msgstr "Il tuo soprannome è:\" %1$s\""
+
+#: dist/converse-no-dependencies.js:90530
+msgid "Error: invalid number of arguments"
+msgstr "Errore: numero non valido di argomenti"
+
+#. *
+#. * @param {AdHocCommands} el
+#.
+#. ESM default export
+#: dist/converse-no-dependencies.js:90650
+msgid "On which entity do you want to run commands?"
+msgstr "Su quale entità vuoi eseguire i comandi?"
+
+#: dist/converse-no-dependencies.js:90651
+msgid ""
+"Certain XMPP services and entities allow privileged users to execute ad-hoc "
+"commands on them."
+msgstr ""
+"Alcuni servizi XMPP ed entità permettono agli utenti privilegiati di "
+"eseguire comandi ad-hoc."
+
+#: dist/converse-no-dependencies.js:90652
+msgid "Commands found"
+msgstr "Comandi trovati"
+
+#: dist/converse-no-dependencies.js:90653
+msgid "List available commands"
+msgstr "Elenca comandi disponibili"
+
+#: dist/converse-no-dependencies.js:90655
+msgid "No commands found"
+msgstr "Nessun comando trovato"
+
+#: dist/converse-no-dependencies.js:90971
+msgid "Sorry, an error occurred while looking for commands on that entity."
+msgstr ""
+"Spiacente, si è verificato un errore cercando comandi su quella entità."
+
+#: dist/converse-no-dependencies.js:90985
+msgid "The specified entity doesn't support ad-hoc commands"
+msgstr "L'entità specificata non supporta comandi ad-hoc"
+
+#: dist/converse-no-dependencies.js:91048
+msgid "An error occurred while trying to fetch the command form"
+msgstr "Si è verificato un errore durante il recupero del form per il comando"
+
+#: dist/converse-no-dependencies.js:91138
+msgid ""
+"Sorry, an error occurred while trying to execute the command. See the "
+"developer console for details"
+msgstr ""
+"Spiacente, si è verificato un errore tentando di eseguire il comando. "
+"Controlla la console del browser per i dettagli"
+
+#: dist/converse-no-dependencies.js:91151
+msgid "Executing"
+msgstr "Esecuzione del comando in corso"
+
+#: dist/converse-no-dependencies.js:91155
+#: dist/converse-no-dependencies.js:91160
+msgid "Completed"
+msgstr "Completato"
+
+#: dist/converse-no-dependencies.js:91201
+msgid ""
+"An error occurred while trying to cancel the command. See the developer "
+"console for details"
+msgstr ""
+"Si è verificato un errore nel tentativo di annullare il comando. Controlla "
+"la console del browser per i dettagli"
+
+#: dist/converse-no-dependencies.js:91208
+msgid "Error: unexpected result"
+msgstr "Errore: risultato inatteso"
+
+#: dist/converse-no-dependencies.js:91412
+#, javascript-format
+msgid "Are you sure you want to remove the bookmark \"%1$s\"?"
+msgstr "Sei sicuro di voler rimuovere il segnalibro \"%1$s\"?"
+
+#: dist/converse-no-dependencies.js:91479
+msgid "Unbookmark this groupchat"
+msgstr "Rimuovi dai segnalibri questa conversazione di gruppo"
+
+#: dist/converse-no-dependencies.js:91480
+#: dist/converse-no-dependencies.js:136126
+#: dist/converse-no-dependencies.js:136647
+msgid "Click to open this groupchat"
+msgstr "Clicca per aprire questa conversazione di gruppo"
+
+#. *
+#. * @param {import('../bookmarks-list').default} el
+#.
+#. ESM default export
+#. *
+#. * @param {import('shared/components/list-filter').default} el
+#.
+#. ESM default export
+#. *
+#. * @param {ListFilter} el
+#.
+#. ESM default export
+#: dist/converse-no-dependencies.js:91521
+#: dist/converse-no-dependencies.js:120153
+#: dist/converse-no-dependencies.js:140645
+msgid "Filter"
+msgstr "Filtra"
+
+#: dist/converse-no-dependencies.js:91967
+#: dist/converse-no-dependencies.js:136715
+msgid "Bookmarks"
+msgstr "Segnalibri"
+
+#: dist/converse-no-dependencies.js:92026
+#, javascript-format
+msgid "Bookmark for \"%1$s\""
+msgstr "Segnalibro per \"%1$s\""
+
+#: dist/converse-no-dependencies.js:92027
+msgid "Would you like this groupchat to be automatically joined upon startup?"
+msgstr ""
+"Vuoi unirti automaticamente a questa conversazione di gruppo subito dopo "
+"aver effettuato l'accesso?"
+
+#: dist/converse-no-dependencies.js:92028
+#: dist/converse-no-dependencies.js:137879
+#: dist/converse-no-dependencies.js:138013
+msgid "Remove"
+msgstr "Rimuovi"
+
+#: dist/converse-no-dependencies.js:92029
+#: dist/converse-no-dependencies.js:100604
+#: dist/converse-no-dependencies.js:113686
+#: dist/converse-no-dependencies.js:123514
+#: dist/converse-no-dependencies.js:138719
+#: dist/converse-no-dependencies.js:139167
+msgid "Name"
+msgstr "Nome"
+
+#: dist/converse-no-dependencies.js:92030
+msgid "What should your nickname for this groupchat be?"
+msgstr ""
+"Quale dovrebbe essere il soprannome per questa conversazione di gruppo?"
+
+#: dist/converse-no-dependencies.js:92031
+msgid "Password (for a protected groupchat)"
+msgstr "Password (per una chat di gruppo protetta)"
+
+#: dist/converse-no-dependencies.js:92032
+msgid ""
+"If the groupchat requires a password to enter, you can save it here. Note "
+"this is not intended to be a secure storage."
+msgstr ""
+"Se la chat di gruppo richiede una password, puoi salvarla qui. Nota: questo "
+"non è pensato per essere un archivio sicuro."
+
+#: dist/converse-no-dependencies.js:92033
+#: dist/converse-no-dependencies.js:100604
+msgid "Update"
+msgstr "Aggiorna"
+
+#: dist/converse-no-dependencies.js:92033
+#: dist/converse-no-dependencies.js:122799
+msgid "Save"
+msgstr "Salva"
+
+#. eslint-disable-line class-methods-use-this
+#: dist/converse-no-dependencies.js:92328
+msgid "Bookmark"
+msgstr "Segnalibro"
+
+#: dist/converse-no-dependencies.js:94133
+msgid ""
+"You have an unsent message which will be lost if you continue. Are you sure?"
+msgstr "Hai un messaggio non inviato che sarà perso se continui. Sei sicuro?"
+
+#: dist/converse-no-dependencies.js:94170
+#: dist/converse-no-dependencies.js:94239
+msgid ""
+"Be aware that other XMPP/Jabber clients (and servers) may not yet support "
+"retractions and that this message may not be removed everywhere."
+msgstr ""
+"Tieni conto che altri client (e server) XMPP/Jabber potrebbero non "
+"supportare ancora il ritiro e che questo messaggio potrebbe non venire "
+"rimosso ovunque."
+
+#: dist/converse-no-dependencies.js:94172
+#: dist/converse-no-dependencies.js:94245
+#: dist/converse-no-dependencies.js:94278
+msgid "Are you sure you want to retract this message?"
+msgstr "Vuoi davvero ritirare questo messaggio?"
+
+#: dist/converse-no-dependencies.js:94214
+msgid "A timeout occurred while trying to retract the message"
+msgstr "Tempo scaduto durante il tentativo di ritirare il tuo messaggio"
+
+#: dist/converse-no-dependencies.js:94218
+msgid "Sorry, you're not allowed to retract this message."
+msgstr "Scusa, non ti è consentito di ritirare questo messaggio."
+
+#: dist/converse-no-dependencies.js:94299
+msgid "You are about to retract this message."
+msgstr "Stai per ritirare questo messaggio."
+
+#: dist/converse-no-dependencies.js:94300
+msgid ""
+"You may optionally include a message, explaining the reason for the "
+"retraction."
+msgstr ""
+"Puoi facoltativamente includere un messaggio, spiegando il motivo del ritiro."
+
+#: dist/converse-no-dependencies.js:94311
+msgid "Message Retraction"
+msgstr "Ritiro del messaggio"
+
+#: dist/converse-no-dependencies.js:94311
+msgid "Optional reason"
+msgstr "Motivazione facoltativa"
+
+#: dist/converse-no-dependencies.js:94323
+msgid "Sorry, you're not allowed to retract this message"
+msgstr "Spiacenti, non ti è consentito ritirare questo messaggio"
+
+#: dist/converse-no-dependencies.js:94439
+msgid "Show media"
+msgstr "Mostra i media"
+
+#: dist/converse-no-dependencies.js:94439
+msgid "Hide media"
+msgstr "Nascondi i media"
+
+#. * @type {MessageActionAttributes}
+#: dist/converse-no-dependencies.js:94561
+msgid "Cancel Editing"
+msgstr "Annulla modifica"
+
+#: dist/converse-no-dependencies.js:94561
+#: dist/converse-no-dependencies.js:100580
+msgid "Edit"
+msgstr "Modifica"
+
+#: dist/converse-no-dependencies.js:94590
+msgid "Retract"
+msgstr "Ritratta"
+
+#: dist/converse-no-dependencies.js:94609
+msgid "Copy"
+msgstr "Copia"
+
+#: dist/converse-no-dependencies.js:94621
+msgid "Reply"
+msgstr ""
+
+#: dist/converse-no-dependencies.js:94631
+msgid "Quote"
+msgstr "Cita"
+
+#: dist/converse-no-dependencies.js:94872
+msgid "Image: "
+msgstr "Immagine: "
+
+#: dist/converse-no-dependencies.js:95474
+msgid "Play"
+msgstr ""
+
+#: dist/converse-no-dependencies.js:95475
+msgid "Pause"
+msgstr ""
+
+#: dist/converse-no-dependencies.js:95476
+msgid "Mute"
+msgstr ""
+
+#: dist/converse-no-dependencies.js:95477
+msgid "Unmute"
+msgstr ""
+
+#: dist/converse-no-dependencies.js:95478
+msgid "Seek"
+msgstr ""
+
+#: dist/converse-no-dependencies.js:95479
+msgid "Volume"
+msgstr ""
+
+#: dist/converse-no-dependencies.js:95480
+msgid "Audio player"
+msgstr ""
+
+#: dist/converse-no-dependencies.js:95481
+msgid "Loading audio..."
+msgstr ""
+
+#: dist/converse-no-dependencies.js:95482
+msgid "Error loading audio"
+msgstr ""
+
+#: dist/converse-no-dependencies.js:95483
+#, fuzzy
+msgid "Current time"
+msgstr "Versione corrente"
+
+#: dist/converse-no-dependencies.js:95484
+#, fuzzy
+msgid "Duration"
+msgstr "Descrizione"
+
+#: dist/converse-no-dependencies.js:95485
+msgid "Playback speed"
+msgstr ""
+
+#. eslint-disable-line class-methods-use-this
+#: dist/converse-no-dependencies.js:99219
+msgid "Message versions"
+msgstr "Versioni del messaggio"
+
+#: dist/converse-no-dependencies.js:99432
+msgid "Are you sure you want to remove this contact?"
+msgstr "Sei sicuro di voler rimuovere questo contatto?"
+
+#: dist/converse-no-dependencies.js:99469
+#, javascript-format
+msgid "Sorry, an error occurred while trying to remove %1$s as a contact"
+msgstr ""
+"Spiacenti, si è verificato un errore durante il tentativo di rimuovere %1$s "
+"come contatto"
+
+#: dist/converse-no-dependencies.js:99501
+msgid "Remove and decline contact request"
+msgstr "Rimuovi e rifiuta la richiesta di contatto"
+
+#: dist/converse-no-dependencies.js:99502
+#, javascript-format
+msgid "Are you sure you want to decline the contact request from %1$s?"
+msgstr "Vuoi davvero rifiutare la richiesta di contatto di %1$s?"
+
+#: dist/converse-no-dependencies.js:99505
+msgid "Also block this user from sending you further messages"
+msgstr "Blocca anche questo utente affinché non ti invii ulteriori messaggi"
+
+#: dist/converse-no-dependencies.js:99530
+msgid "Contact request declined and user blocked"
+msgstr "Richiesta di contatto rifiutata e utente bloccato"
+
+#: dist/converse-no-dependencies.js:99536
+msgid "Contact request declined"
+msgstr "Richiesta di contatto rifiutata"
+
+#: dist/converse-no-dependencies.js:99569
+msgid "Do you want to block this contact, so they cannot send you messages?"
+msgstr "Vuoi bloccare questo contatto in modo che non possa inviarti messaggi?"
+
+#: dist/converse-no-dependencies.js:99610
+#, javascript-format
+msgid "Sorry, an error occurred while trying to block %1$s"
+msgstr ""
+"Spiacenti, si è verificato un errore durante il tentativo di bloccare %1$s"
+
+#: dist/converse-no-dependencies.js:99643
+msgid "Do you want to unblock this contact, so they can send you messages?"
+msgstr "Vuoi sbloccare questo contatto in modo che possa inviarti messaggi?"
+
+#: dist/converse-no-dependencies.js:99675
+#, javascript-format
+msgid "Sorry, an error occurred while trying to unblock %1$s"
+msgstr ""
+"Spiacenti, si è verificato un errore durante il tentativo di sbloccare %1$s"
+
+#: dist/converse-no-dependencies.js:100474
+msgid "Neither of you receive presence updates"
+msgstr "Nessuno di voi riceve aggiornamenti sulla presenza"
+
+#: dist/converse-no-dependencies.js:100476
+msgid "Only you receive presence updates"
+msgstr "Solo tu ricevi gli aggiornamenti sulla presenza"
+
+#: dist/converse-no-dependencies.js:100478
+msgid "Only they receive presence updates"
+msgstr "Solo loro ricevono aggiornamenti sulla presenza"
+
+#: dist/converse-no-dependencies.js:100480
+msgid "Both of you receive presence updates"
+msgstr "Entrambi ricevete aggiornamenti sulla presenza"
+
+#: dist/converse-no-dependencies.js:100488
+msgid "Remove from blocklist"
+msgstr "Rimuovi dalla lista nera"
+
+#: dist/converse-no-dependencies.js:100496
+msgid "Add to blocklist"
+msgstr "Aggiungi alla lista nera"
+
+#: dist/converse-no-dependencies.js:100504
+msgid "Add as contact"
+msgstr "Aggiungi come contatto"
+
+#: dist/converse-no-dependencies.js:100512
+msgid "Remove as contact"
+msgstr "Rimuovi dai contatti"
+
+#: dist/converse-no-dependencies.js:100520
+#: dist/converse-no-dependencies.js:139164
+msgid "Accept"
+msgstr "Accetta"
+
+#: dist/converse-no-dependencies.js:100528
+msgid "Decline"
+msgstr "Rifiuta"
+
+#: dist/converse-no-dependencies.js:100571
+#: dist/converse-no-dependencies.js:126909
+msgid "Email"
+msgstr "Email"
+
+#: dist/converse-no-dependencies.js:100572
+#: dist/converse-no-dependencies.js:126910
+msgid "Full Name"
+msgstr "Nome Completo"
+
+#: dist/converse-no-dependencies.js:100575
+#: dist/converse-no-dependencies.js:126916
+msgid "URL"
+msgstr "URL"
+
+#: dist/converse-no-dependencies.js:100576
+#: dist/converse-no-dependencies.js:138717
+#: dist/converse-no-dependencies.js:139165
+msgid "Groups"
+msgstr "Gruppi"
+
+#: dist/converse-no-dependencies.js:100577
+#: dist/converse-no-dependencies.js:138718
+#: dist/converse-no-dependencies.js:139166
+msgid "Use commas to separate multiple values"
+msgstr "Utilizzare le virgole per separare più valori"
+
+#: dist/converse-no-dependencies.js:100578
+#: dist/converse-no-dependencies.js:126918
+msgid "OMEMO"
+msgstr "OMEMO"
+
+#: dist/converse-no-dependencies.js:100579
+#: dist/converse-no-dependencies.js:126919
+msgid "Profile"
+msgstr "Profilo"
+
+#: dist/converse-no-dependencies.js:100598
+msgid "Presence"
+msgstr "Presenza"
+
+#: dist/converse-no-dependencies.js:100600
+#: dist/converse-no-dependencies.js:139435
+msgid "Contact Request"
+msgstr "Richiesta di contatto"
+
+#: dist/converse-no-dependencies.js:101175
+msgid "Uploading file:"
+msgstr "Caricamento file:"
+
+#: dist/converse-no-dependencies.js:101248
+msgid "Retry"
+msgstr "Riprova"
+
+#: dist/converse-no-dependencies.js:101956
+#, fuzzy
+msgid "Replying to a message"
+msgstr "Invia il messaggio"
+
+#: dist/converse-no-dependencies.js:101963
+#, fuzzy
+msgid "(empty message)"
+msgstr "Nuovi messaggi"
+
+#: dist/converse-no-dependencies.js:102291
+msgid "This message has been edited"
+msgstr "Questo messaggio è stato modificato"
+
+#. *
+#. * @param {import('../message').default} el
+#.
+#. ESM default export
+#: dist/converse-no-dependencies.js:102300
+msgid "Show more"
+msgstr "Mostra di più"
+
+#: dist/converse-no-dependencies.js:102302
+msgid "Show less"
+msgstr "Mostra meno"
+
+#: dist/converse-no-dependencies.js:102304
+msgid "Message delivery failed."
+msgstr "Recapito del messaggio non riuscito."
+
+#: dist/converse-no-dependencies.js:102936
+msgid "A moderator"
+msgstr "Un moderatore"
+
+#: dist/converse-no-dependencies.js:102937
+#: dist/converse-no-dependencies.js:102939
+#, javascript-format
+msgid "%1$s has removed a message"
+msgstr "%1$s ha rimosso un messaggio"
+
+#: dist/converse-no-dependencies.js:102939
+msgid "You have removed a message"
+msgstr "Hai rimosso un messaggio"
+
+#: dist/converse-no-dependencies.js:105541
+msgid "Search results"
+msgstr "Cerca risultati"
+
+#: dist/converse-no-dependencies.js:105570
+msgid "Search"
+msgstr "Cerca"
+
+#: dist/converse-no-dependencies.js:106180
+msgid "Insert emojis"
+msgstr "Inserisci emoji"
+
+#. ESM default export
+#: dist/converse-no-dependencies.js:106847
+msgid "Message characters remaining"
+msgstr "Caratteri rimanenti per il messaggio"
+
+#: dist/converse-no-dependencies.js:107059
+msgid "Send the message"
+msgstr "Invia il messaggio"
+
+#: dist/converse-no-dependencies.js:107336
+msgid "Start a call"
+msgstr "Inizia una chiamata"
+
+#: dist/converse-no-dependencies.js:107366
+msgid "Choose a file to send"
+msgstr "Scegli un file da inviare"
+
+#: dist/converse-no-dependencies.js:107383
+msgid "Click to write as a normal (non-spoiler) message"
+msgstr "Clicca per scrivere un messaggio normale (senza spoiler)"
+
+#: dist/converse-no-dependencies.js:107385
+msgid "Click to write your message as a spoiler"
+msgstr "Clicca per scrivere un messaggio come spoiler"
+
+#: dist/converse-no-dependencies.js:107585
+msgid "The User's Profile Image"
+msgstr "L'immagine di profilo dell'utente"
+
+#: dist/converse-no-dependencies.js:107921
+#: dist/converse-no-dependencies.js:124529
+#: dist/converse-no-dependencies.js:137888
+msgid "Details"
+msgstr "Dettagli"
+
+#: dist/converse-no-dependencies.js:107922
+msgid "See more information about this person"
+msgstr "Mostra più informazioni su questa persona"
+
+#: dist/converse-no-dependencies.js:107964
+msgid "Unblock user"
+msgstr "Sblocca utente"
+
+#: dist/converse-no-dependencies.js:107965
+msgid "Are you sure you want to unblock this user?"
+msgstr "Sei sicuro di voler sbloccare questo utente?"
+
+#: dist/converse-no-dependencies.js:107980
+msgid "Unblock this user"
+msgstr "Sblocca questo utente"
+
+#: dist/converse-no-dependencies.js:107981
+msgid "Allow this user to send you messages"
+msgstr "Consenti a questo utente di inviarti messaggi"
+
+#: dist/converse-no-dependencies.js:107998
+msgid "Block user"
+msgstr "Blocca utente"
+
+#: dist/converse-no-dependencies.js:107999
+#, javascript-format
+msgid "Are you sure you want to prevent %1$s from contacting you further?"
+msgstr "Vuoi davvero impedire a %1$s di contattarti ulteriormente?"
+
+#: dist/converse-no-dependencies.js:108017
+msgid "Block this user"
+msgstr "Blocca questo utente"
+
+#: dist/converse-no-dependencies.js:108018
+msgid "Prevent this user from sending you any further messages"
+msgstr "Impedisci a questo utente di inviarti ulteriori messaggi"
+
+#: dist/converse-no-dependencies.js:108033
+msgid "Close and end this conversation"
+msgstr "Chiudi e termina questa conversazione"
+
+#. ESM default export
+#. *
+#. * @param {import('../bottom-panel').default} el
+#.
+#. ESM default export
+#. *
+#. * @param {import('../occupant-bottom-panel').default} el
+#.
+#. ESM default export
+#: dist/converse-no-dependencies.js:108138
+#: dist/converse-no-dependencies.js:118306
+#: dist/converse-no-dependencies.js:119368
+msgid "You have unread messages"
+msgstr "Hai messaggi non letti"
+
+#: dist/converse-no-dependencies.js:108280
+msgid "Are you sure you want to clear the messages from this conversation?"
+msgstr "Sei sicuro di volere pulire i messaggi da questa conversazione?"
+
+#: dist/converse-no-dependencies.js:108595
+#, javascript-format
+msgid "Replying to %1$s"
+msgstr ""
+
+#: dist/converse-no-dependencies.js:108597
+#, fuzzy
+msgid "Cancel reply"
+msgstr "Annulla"
+
+#: dist/converse-no-dependencies.js:108683
+#: dist/converse-no-dependencies.js:117634
+msgid "Hidden message"
+msgstr "Messaggio Nascosto"
+
+#: dist/converse-no-dependencies.js:108683
+#: dist/converse-no-dependencies.js:117634
+msgid "Message"
+msgstr "Messaggio"
+
+#: dist/converse-no-dependencies.js:108684
+#: dist/converse-no-dependencies.js:117635
+msgid "Optional hint"
+msgstr "Suggerimento opzionale"
+
+#: dist/converse-no-dependencies.js:109179
+msgid "Sorry, the connection has been lost, and your message could not be sent"
+msgstr ""
+"Spiacente, la connessione è stata persa e il tuo messaggio non è stato "
+"inviato"
+
+#: dist/converse-no-dependencies.js:110766
+msgid "Remove messages"
+msgstr "Rimuovi messaggi"
+
+#: dist/converse-no-dependencies.js:110767
+msgid "Close this chat"
+msgstr "Chiudi questa conversazione"
+
+#: dist/converse-no-dependencies.js:110768
+msgid "Write in the third person"
+msgstr "Scrivi in terza persona"
+
+#: dist/converse-no-dependencies.js:110769
+#: dist/converse-no-dependencies.js:122076
+msgid "Show this menu"
+msgstr "Mostra questo menu"
+
+#: dist/converse-no-dependencies.js:110989
+#: dist/converse-no-dependencies.js:118747
+#: dist/converse-no-dependencies.js:139028
+#: dist/converse-no-dependencies.js:139825
+msgid "Please enter a valid XMPP address"
+msgstr "Inserisci un indirizzo XMPP valido"
+
+#: dist/converse-no-dependencies.js:111176
+msgid "A big thank you to our sponsors 🙏"
+msgstr "Un grande ringraziamento ai nostri sponsor 🙏"
+
+#: dist/converse-no-dependencies.js:111329
+msgid ""
+"To improve performance, we cache your data in this browser. Uncheck this box "
+"if this is a public computer or if you want your data to be deleted when you "
+"log out. It's important that you explicitly log out, otherwise not all "
+"cached data might be deleted. Please note, when using an untrusted device, "
+"OMEMO encryption is NOT available."
+msgstr ""
+"Per migliorare le prestazioni, memorizziamo i tuoi dati nella cache in "
+"questo browser. Deseleziona questa casella se si tratta di un computer "
+"pubblico o se desideri che i tuoi dati vengano eliminati quando esci. È "
+"importante disconnettersi esplicitamente, altrimenti non tutti i dati "
+"memorizzati nella cache potrebbero essere eliminati. Nota bene, quando "
+"utilizzi un dispositivo non fidato, la crittografia OMEMO NON è disponibile."
+
+#: dist/converse-no-dependencies.js:111330
+msgid "This is a trusted device"
+msgstr "Questo è un dispositivo fidato"
+
+#: dist/converse-no-dependencies.js:111331
+msgid "Info"
+msgstr "Info"
+
+#: dist/converse-no-dependencies.js:111334
+#: dist/converse-no-dependencies.js:133777
+msgid "Connection URL"
+msgstr "URL di connessione"
+
+#: dist/converse-no-dependencies.js:111335
+msgid "HTTP or websocket URL that is used to connect to your XMPP server"
+msgstr "URL HTTP o websocket usato per connettere al tuo server XMPP"
+
+#: dist/converse-no-dependencies.js:111336
+msgid "e.g. wss://example.org/xmpp-websocket"
+msgstr "es. wss://esempio.org/xmpp-websocket"
+
+#: dist/converse-no-dependencies.js:111340
+msgid "Password"
+msgstr "Password"
+
+#: dist/converse-no-dependencies.js:111349
+msgid "Log in"
+msgstr "Accedi"
+
+#: dist/converse-no-dependencies.js:111353
+msgid "Username"
+msgstr "Nome utente"
+
+#: dist/converse-no-dependencies.js:111353
+msgid "user@domain"
+msgstr "utente@dominio"
+
+#: dist/converse-no-dependencies.js:111360
+msgid "Disconnected"
+msgstr "Disconnesso"
+
+#: dist/converse-no-dependencies.js:111361
+msgid "Click here to log in anonymously"
+msgstr "Clicca per accedere in modo anonimo"
+
+#: dist/converse-no-dependencies.js:111949
+msgid "Chat"
+msgstr "Chat"
+
+#: dist/converse-no-dependencies.js:112526
+msgid "About Converse"
+msgstr "Informazioni su Converse"
+
+#: dist/converse-no-dependencies.js:113232
+msgid "Show details about this chat client"
+msgstr "Mostra più dettagli su questo client"
+
+#: dist/converse-no-dependencies.js:113672
+msgid "Discover Services"
+msgstr "Scopri i servizi"
+
+#: dist/converse-no-dependencies.js:113674
+msgid "Inspect"
+msgstr "Ispeziona"
+
+#: dist/converse-no-dependencies.js:113674
+msgid "Service"
+msgstr "Servizio"
+
+#: dist/converse-no-dependencies.js:113685
+msgid "Identities"
+msgstr "Identità"
+
+#: dist/converse-no-dependencies.js:113686
+msgid "Type"
+msgstr "Tipo"
+
+#: dist/converse-no-dependencies.js:113686
+#: dist/converse-no-dependencies.js:133735
+msgid "Category"
+msgstr "Categoria"
+
+#: dist/converse-no-dependencies.js:113690
+msgid "Items"
+msgstr "Elementi"
+
+#: dist/converse-no-dependencies.js:113697
+#: dist/converse-no-dependencies.js:123507
+msgid "Features"
+msgstr "Funzionalità"
+
+#: dist/converse-no-dependencies.js:114070
+msgid "No service found with that XMPP address"
+msgstr "Nessun servizio trovato con quell'indirizzo XMPP"
+
+#: dist/converse-no-dependencies.js:114077
+#, javascript-format
+msgid "Error: %1$s"
+msgstr "Errore: %1$s"
+
+#: dist/converse-no-dependencies.js:114478
+msgid "Close these announcements"
+msgstr "Chiudi questi annunci"
+
+#: dist/converse-no-dependencies.js:114911
+msgid "Click to open this server message"
+msgstr "Clicca per aprire questo messaggio del server"
+
+#: dist/converse-no-dependencies.js:114922
+msgid "Announcements"
+msgstr "Annunci"
+
+#: dist/converse-no-dependencies.js:115327
+msgid "Click to load missing messages"
+msgstr "Clicca per caricare i messaggi mancanti"
+
+#: dist/converse-no-dependencies.js:116080
+#: dist/converse-no-dependencies.js:116102
+msgid "Minimize"
+msgstr "Ridotto"
+
+#: dist/converse-no-dependencies.js:116081
+msgid "Minimize this chat"
+msgstr "Riduci questa conversazione"
+
+#: dist/converse-no-dependencies.js:116103
+msgid "Minimize this groupchat"
+msgstr "Riduci questa conversazione"
+
+#: dist/converse-no-dependencies.js:116237
+msgid "hidden"
+msgstr "nascosta"
+
+#. *
+#. * @param {import('../minimized-chat').default} el
+#.
+#. ESM default export
+#: dist/converse-no-dependencies.js:116605
+msgid "Click to restore this chat"
+msgstr "Clicca per ripristinare questa conversazione"
+
+#. *
+#. * @param {import('../affiliation-form').default} el
+#.
+#. ESM default export
+#: dist/converse-no-dependencies.js:116942
+msgid "Change affiliation"
+msgstr "Cambia l'affiliazione"
+
+#: dist/converse-no-dependencies.js:116943
+msgid "New affiliation"
+msgstr "Nuova affiliazione"
+
+#: dist/converse-no-dependencies.js:117251
+msgid "Timeout error while trying to set the affiliation"
+msgstr "Tempo scaduto tentando di impostare l'affiliazione"
+
+#: dist/converse-no-dependencies.js:117253
+msgid "Sorry, you're not allowed to make that change"
+msgstr "Spiacente, non ti è permesso effettuare quella modifica"
+
+#: dist/converse-no-dependencies.js:117255
+msgid "Sorry, something went wrong while trying to set the affiliation"
+msgstr ""
+"Scusa, si è verificato un errore durante l'impostazione dell'affiliazione"
+
+#. *
+#. * @param {import('../role-form').default} el
+#.
+#. ESM default export
+#: dist/converse-no-dependencies.js:117361
+msgid "Change role"
+msgstr "Cambia ruolo"
+
+#: dist/converse-no-dependencies.js:117362
+msgid "New Role"
+msgstr "Nuovo Ruolo"
+
+#: dist/converse-no-dependencies.js:117530
+msgid "You're not allowed to make that change"
+msgstr "Non ti è permesso effettuare questa modifica"
+
+#: dist/converse-no-dependencies.js:117532
+msgid "Sorry, something went wrong while trying to set the role"
+msgstr "Scusa, si è verificato un errore durante l'impostazione del ruolo"
+
+#: dist/converse-no-dependencies.js:118049
+msgid "Change nickname"
+msgstr "Cambia soprannome"
+
+#: dist/converse-no-dependencies.js:118049
+msgid "Enter groupchat"
+msgstr "Entra nella conversazione di gruppo"
+
+#: dist/converse-no-dependencies.js:118050
+msgid "Choose a nickname to enter"
+msgstr "Scegli un soprannome per entrare"
+
+#: dist/converse-no-dependencies.js:118050
+msgid "Please choose your nickname"
+msgstr "Per favore scegli il tuo soprannome"
+
+#: dist/converse-no-dependencies.js:118308
+msgid "You're not allowed to send messages in this room"
+msgstr "Non ti è permesso inviare messaggi in questa stanza"
+
+#. ESM default export
+#: dist/converse-no-dependencies.js:118745
+#: dist/converse-no-dependencies.js:119374
+msgid "Invite"
+msgstr "Invita"
+
+#: dist/converse-no-dependencies.js:118746
+msgid "user@example.org"
+msgstr "utente@esempio.org"
+
+#: dist/converse-no-dependencies.js:118749
+msgid "Optional reason for the invitation"
+msgstr "Motivazione facoltativa per l'invito"
+
+#: dist/converse-no-dependencies.js:118860
+msgid "Invite someone to this groupchat"
+msgstr "Invita qualcuno in questa conversazione di gruppo"
+
+#. * @param {MUCOccupant} o
+#: dist/converse-no-dependencies.js:119116
+#, javascript-format
+msgid "Click to mention %1$s in your message."
+msgstr "Clicca per menzionare %1$s nel tuo messaggio."
+
+#: dist/converse-no-dependencies.js:119127
+msgid "Owner"
+msgstr "Proprietario"
+
+#: dist/converse-no-dependencies.js:119131
+msgid "Admin"
+msgstr "Amministratore"
+
+#: dist/converse-no-dependencies.js:119135
+msgid "Member"
+msgstr "Membro"
+
+#: dist/converse-no-dependencies.js:119139
+msgid "Moderator"
+msgstr "Moderatore"
+
+#: dist/converse-no-dependencies.js:119143
+msgid "Visitor"
+msgstr "Visitatore"
+
+#: dist/converse-no-dependencies.js:119203
+msgid "This user is a moderator."
+msgstr "Questo utente è un moderatore."
+
+#: dist/converse-no-dependencies.js:119204
+msgid "This user can send messages in this groupchat."
+msgstr "Questo utente può inviare messaggi in questa conversazione di gruppo."
+
+#: dist/converse-no-dependencies.js:119205
+msgid "This user can NOT send messages in this groupchat."
+msgstr ""
+"Questo utente NON può inviare messaggi in questa conversazione di gruppo."
+
+#: dist/converse-no-dependencies.js:119370
+msgid ""
+"This user is not currently in this groupchat and can't receive messages."
+msgstr ""
+"Questo utente non è attualmente in questa chat di gruppo e non può ricevere "
+"messaggi."
+
+#: dist/converse-no-dependencies.js:119371
+msgid "Invite this user to join this groupchat"
+msgstr "Invita questo utente a unirsi a questa chat di gruppo"
+
+#: dist/converse-no-dependencies.js:119372
+msgid "Open a one-on-one chat with this user"
+msgstr "Apri una chat individuale con questo utente"
+
+#: dist/converse-no-dependencies.js:119373
+msgid "Open Chat"
+msgstr "Apri chat"
+
+#: dist/converse-no-dependencies.js:119702
+#: dist/converse-no-dependencies.js:126562
+msgid "Success"
+msgstr "Completato"
+
+#: dist/converse-no-dependencies.js:119702
+msgid "The user has been invited to join this groupchat"
+msgstr "L'utente è stato invitato a partecipare a questa chat di gruppo"
+
+#: dist/converse-no-dependencies.js:120154
+msgid "Filter by name"
+msgstr "Filtra per nome"
+
+#: dist/converse-no-dependencies.js:120155
+#: dist/converse-no-dependencies.js:140648
+msgid "Filter by status"
+msgstr "Filtra per stato"
+
+#: dist/converse-no-dependencies.js:120156
+#: dist/converse-no-dependencies.js:140649
+msgid "Any"
+msgstr "Qualsiasi"
+
+#: dist/converse-no-dependencies.js:120159
+#: dist/converse-no-dependencies.js:126680
+msgid "Busy"
+msgstr "Occupato"
+
+#. *
+#. * @param {import('../occupants').default} el
+#.
+#. ESM default export
+#: dist/converse-no-dependencies.js:120321
+msgid "Participant"
+msgstr "Partecipante"
+
+#: dist/converse-no-dependencies.js:120321
+#: dist/converse-no-dependencies.js:120528
+msgid "Participants"
+msgstr "Partecipanti"
+
+#: dist/converse-no-dependencies.js:120322
+#: dist/converse-no-dependencies.js:120526
+msgid "Hide"
+msgstr "Nascondi"
+
+#: dist/converse-no-dependencies.js:120323
+#: dist/converse-no-dependencies.js:140836
+msgid "Show filter"
+msgstr "Mostra filtro"
+
+#: dist/converse-no-dependencies.js:120324
+#: dist/converse-no-dependencies.js:140837
+msgid "Hide filter"
+msgstr "Nascondi filtro"
+
+#: dist/converse-no-dependencies.js:120326
+msgid "Invite someone"
+msgstr "Invita qualcuno"
+
+#: dist/converse-no-dependencies.js:120327
+msgid "Invite someone to join this groupchat"
+msgstr "Invita qualcuno ad unirsi a questa conversazione di gruppo"
+
+#: dist/converse-no-dependencies.js:120527
+msgid "No participant data found"
+msgstr "Nessun dato del partecipante trovato"
+
+#: dist/converse-no-dependencies.js:120529
+msgid "Show details"
+msgstr "Mostra dettagli"
+
+#: dist/converse-no-dependencies.js:122070
+msgid "Change user's affiliation to admin"
+msgstr "Cambia l'affiliazione dell'utente ad amministratore"
+
+#: dist/converse-no-dependencies.js:122071
+msgid "Ban user by changing their affiliation to outcast"
+msgstr "Bandisci l'utente cambiando l'affiliazione ad escluso"
+
+#: dist/converse-no-dependencies.js:122072
+msgid "Clear the chat area"
+msgstr "Pulisci l'area della conversazione"
+
+#: dist/converse-no-dependencies.js:122073
+msgid "Close this groupchat"
+msgstr "Chiudi questa conversazione di gruppo"
+
+#: dist/converse-no-dependencies.js:122074
+msgid "Change user role to participant"
+msgstr "Cambia il ruolo dell'utente in partecipante"
+
+#: dist/converse-no-dependencies.js:122075
+#: dist/converse-no-dependencies.js:124599
+msgid "Remove this groupchat"
+msgstr "Rimuovi questa conversazione di gruppo"
+
+#: dist/converse-no-dependencies.js:122077
+msgid "Kick user from groupchat"
+msgstr "Espelli utente dalla conversazione di gruppo"
+
+#: dist/converse-no-dependencies.js:122078
+msgid "Write in 3rd person"
+msgstr "Scrivi in terza persona"
+
+#: dist/converse-no-dependencies.js:122079
+msgid "Grant membership to a user"
+msgstr "Concedi lo stato di membro ad un utente"
+
+#: dist/converse-no-dependencies.js:122080
+msgid "Opens up the moderator tools GUI"
+msgstr "Apri l'interfaccia degli strumenti di moderazione"
+
+#: dist/converse-no-dependencies.js:122081
+msgid "Remove user's ability to post messages"
+msgstr "Rimuovi la possibilità di inviare messaggi dell'utente"
+
+#: dist/converse-no-dependencies.js:122082
+#: dist/converse-no-dependencies.js:123828
+msgid "Change your nickname"
+msgstr "Cambia il tuo soprannome"
+
+#: dist/converse-no-dependencies.js:122083
+msgid "Grant moderator role to user"
+msgstr "Concedi il ruolo di moderatore all'utente"
+
+#: dist/converse-no-dependencies.js:122084
+msgid "Grant ownership of this groupchat"
+msgstr "Concedi la proprietà di questa conversazione di gruppo"
+
+#: dist/converse-no-dependencies.js:122085
+msgid "Register your nickname"
+msgstr "Registra il tuo soprannome"
+
+#: dist/converse-no-dependencies.js:122086
+msgid "Revoke the user's current affiliation"
+msgstr "Revoca l'attuale affiliazione dell'utente"
+
+#: dist/converse-no-dependencies.js:122087
+msgid "Set groupchat subject"
+msgstr "Imposta l'oggetto della conversazione di gruppo"
+
+#: dist/converse-no-dependencies.js:122088
+msgid "Set groupchat subject (alias for /subject)"
+msgstr "Imposta l'oggetto della conversazione di gruppo (alias per /oggetto)"
+
+#: dist/converse-no-dependencies.js:122089
+msgid "Allow muted user to post messages"
+msgstr "Consenti all'utente silenziato di inviare messaggi"
+
+#: dist/converse-no-dependencies.js:122178
+msgid ""
+"The conversation has moved to a new address. Click the link below to enter."
+msgstr ""
+"La conversazione è stata trasferita ad un nuovo indirizzo. Clicca il "
+"collegamento sottostante per entrare."
+
+#. ESM default export
+#: dist/converse-no-dependencies.js:122184
+msgid "This groupchat no longer exists"
+msgstr "Questa conversazione di gruppo non esiste più"
+
+#: dist/converse-no-dependencies.js:122185
+#, javascript-format
+msgid "The following reason was given: \"%1$s\""
+msgstr "È stata data la seguente motivazione: \"%1$s\""
+
+#: dist/converse-no-dependencies.js:122654
+#, javascript-format
+msgid "This action was done by %1$s."
+msgstr "Questa azione è stata fatta da %1$s."
+
+#: dist/converse-no-dependencies.js:122658
+#, javascript-format
+msgid "The reason given is: \"%1$s\"."
+msgstr "La motivazione data è: \"%1$s\"."
+
+#: dist/converse-no-dependencies.js:122778
+msgid "Loading configuration form"
+msgstr "Caricamento del modulo di configurazione"
+
+#: dist/converse-no-dependencies.js:123089
+#, javascript-format
+msgid "Configure %1$s"
+msgstr "Configura %1$s"
+
+#: dist/converse-no-dependencies.js:123227
+msgid "Sorry, an error occurred while trying to submit the config form."
+msgstr ""
+"Scusa, si è verificato un errore durante il tentativo di inviare il modulo "
+"di configurazione."
+
+#: dist/converse-no-dependencies.js:123254
+msgid "Sorry, an error happened while trying to save the groupchat avatar."
+msgstr ""
+"Spiacenti, si è verificato un errore durante il salvataggio dell'avatar del "
+"gruppo."
+
+#: dist/converse-no-dependencies.js:123255
+#: dist/converse-no-dependencies.js:127334
+msgid "You can check your browser's developer console for any error output."
+msgstr ""
+"Puoi controllare la console per sviluppatori del tuo browser per qualsiasi "
+"output di errore."
+
+#: dist/converse-no-dependencies.js:123490
+msgid "Topic"
+msgstr "Argomento"
+
+#: dist/converse-no-dependencies.js:123491
+msgid "Topic author"
+msgstr "Autore argomento"
+
+#: dist/converse-no-dependencies.js:123503
+msgid "XMPP address"
+msgstr "Indirizzo XMPP"
+
+#: dist/converse-no-dependencies.js:123504
+msgid "Message archiving"
+msgstr "Archiviazione Messaggi"
+
+#: dist/converse-no-dependencies.js:123505
+msgid "Messages are archived on the server"
+msgstr "Messaggi sono archiviati sul server"
+
+#: dist/converse-no-dependencies.js:123506
+msgid "Description"
+msgstr "Descrizione"
+
+#: dist/converse-no-dependencies.js:123508
+#: dist/converse-no-dependencies.js:136026
+msgid "Hidden"
+msgstr "Nascosta"
+
+#: dist/converse-no-dependencies.js:123509
+msgid "This groupchat is not publicly searchable"
+msgstr "Questa conversazione di gruppo non è cercabile pubblicamente"
+
+#: dist/converse-no-dependencies.js:123510
+msgid "This groupchat is restricted to members only"
+msgstr "Questa conversazione di gruppo è ristretta ai soli membri"
+
+#: dist/converse-no-dependencies.js:123511
+msgid "Members only"
+msgstr "Solo membri"
+
+#: dist/converse-no-dependencies.js:123512
+#: dist/converse-no-dependencies.js:136028
+msgid "Moderated"
+msgstr "Moderata"
+
+#: dist/converse-no-dependencies.js:123513
+msgid ""
+"Participants entering this groupchat need to request permission to write"
+msgstr ""
+"I partecipanti che entrano in questa conversazione di gruppo devono "
+"richiedere il permesso di scrivere"
+
+#: dist/converse-no-dependencies.js:123515
+msgid "This groupchat does not require a password upon entry"
+msgstr "Questa conversazione di gruppo non richiede una password per accedere"
+
+#: dist/converse-no-dependencies.js:123516
+msgid "No password required"
+msgstr "Nessuna password richiesta"
+
+#: dist/converse-no-dependencies.js:123517
+msgid "Not anonymous"
+msgstr "Non anonima"
+
+#: dist/converse-no-dependencies.js:123518
+msgid "All other groupchat participants can see your XMPP address"
+msgstr ""
+"Tutti gli altri partecipanti alla conversazione di gruppo possono vedere il "
+"tuo indirizzo XMPP"
+
+#: dist/converse-no-dependencies.js:123519
+msgid "Not moderated"
+msgstr "Non moderata"
+
+#: dist/converse-no-dependencies.js:123520
+msgid "Participants entering this groupchat can write right away"
+msgstr ""
+"I partecipanti che entrano in questa conversazione di gruppo possono "
+"scrivere immediatamente"
+
+#: dist/converse-no-dependencies.js:123521
+msgid "Online users"
+msgstr "Utenti in linea"
+
+#: dist/converse-no-dependencies.js:123522
+#: dist/converse-no-dependencies.js:136030
+msgid "Open"
+msgstr "Aperta"
+
+#: dist/converse-no-dependencies.js:123523
+msgid "Anyone can join this groupchat"
+msgstr "Chiunque può unirsi a questa conversazione di gruppo"
+
+#: dist/converse-no-dependencies.js:123524
+msgid "This groupchat requires a password before entry"
+msgstr "Questa conversazione di gruppo richiede una password per accedere"
+
+#: dist/converse-no-dependencies.js:123525
+msgid "Password protected"
+msgstr "Protetto da Password"
+
+#: dist/converse-no-dependencies.js:123526
+msgid "Persistent"
+msgstr "Persistente"
+
+#: dist/converse-no-dependencies.js:123527
+msgid "This groupchat persists even if it's unoccupied"
+msgstr "Questa conversazione di gruppo persiste anche se diventa inoccupata"
+
+#: dist/converse-no-dependencies.js:123528
+#: dist/converse-no-dependencies.js:136032
+msgid "Public"
+msgstr "Pubblica"
+
+#: dist/converse-no-dependencies.js:123529
+msgid "This groupchat is publicly searchable"
+msgstr "Questa conversazione di gruppo è ricercabile pubblicamente"
+
+#: dist/converse-no-dependencies.js:123530
+#: dist/converse-no-dependencies.js:136033
+msgid "Semi-anonymous"
+msgstr "Semi-anonima"
+
+#: dist/converse-no-dependencies.js:123531
+msgid "Only moderators can see your XMPP address"
+msgstr "Solo i moderatori possono vedere il tuo indirizzo XMPP"
+
+#: dist/converse-no-dependencies.js:123532
+#: dist/converse-no-dependencies.js:136034
+msgid "Temporary"
+msgstr "Temporanea"
+
+#: dist/converse-no-dependencies.js:123533
+msgid "This groupchat will disappear once the last person leaves"
+msgstr "Questa conversazione di gruppo sparirà se diventa inoccupata"
+
+#: dist/converse-no-dependencies.js:123704
+msgid "Groupchat info"
+msgstr "Info del gruppo"
+
+#: dist/converse-no-dependencies.js:124122
+msgid "Hide the groupchat topic"
+msgstr "Nascondi l'argomento della conversazione"
+
+#: dist/converse-no-dependencies.js:124125
+#: dist/converse-no-dependencies.js:136125
+msgid "Show more information on this groupchat"
+msgstr "Mostra più informazioni su questa conversazione di gruppo"
+
+#: dist/converse-no-dependencies.js:124530
+msgid "Show more information about this groupchat"
+msgstr "Mostra più informazioni su questa conversazione di gruppo"
+
+#: dist/converse-no-dependencies.js:124540
+msgid "Configure"
+msgstr "Configura"
+
+#: dist/converse-no-dependencies.js:124541
+msgid "Configure this groupchat"
+msgstr "Configura questa conversazione di gruppo"
+
+#: dist/converse-no-dependencies.js:124552
+msgid "Change the nickname you're using in this groupchat"
+msgstr "Cambia il soprannome che usi in questa conversazione di gruppo"
+
+#: dist/converse-no-dependencies.js:124563
+msgid "Show topic"
+msgstr "Mostra argomento"
+
+#: dist/converse-no-dependencies.js:124563
+msgid "Hide topic"
+msgstr "Nascondi argomento"
+
+#: dist/converse-no-dependencies.js:124564
+msgid "Show the topic message in the heading"
+msgstr "Mostra l'argomento nell'intestazione"
+
+#: dist/converse-no-dependencies.js:124564
+msgid "Hide the topic in the heading"
+msgstr "Nascondi l'argomento nell'intestazione"
+
+#: dist/converse-no-dependencies.js:124574
+msgid "Show participants"
+msgstr "Mosta partecipanti"
+
+#: dist/converse-no-dependencies.js:124574
+msgid "Hide participants"
+msgstr "Nascondi partecipanti"
+
+#: dist/converse-no-dependencies.js:124575
+msgid "Show the groupchat participants"
+msgstr "Mosta partecipanti del gruppo"
+
+#: dist/converse-no-dependencies.js:124575
+msgid "Hide the groupchat participants"
+msgstr "Nascondi partecipanti del gruppo"
+
+#: dist/converse-no-dependencies.js:124586
+msgid "Moderate"
+msgstr "Modera"
+
+#: dist/converse-no-dependencies.js:124587
+msgid "Moderate this groupchat"
+msgstr "Modera questa conversazione di gruppo"
+
+#: dist/converse-no-dependencies.js:124598
+msgid "Destroy"
+msgstr "Distruggi"
+
+#: dist/converse-no-dependencies.js:124611
+msgid "Leave"
+msgstr "Esci"
+
+#: dist/converse-no-dependencies.js:124612
+msgid "Leave and close this groupchat"
+msgstr "Esci e chiudi questa conversazione di gruppo"
+
+#: dist/converse-no-dependencies.js:124621
+msgid "Are you sure you want to leave this groupchat?"
+msgstr "Vuoi veramente abbandonare questa conversazione di gruppo?"
+
+#. ESM default export
+#: dist/converse-no-dependencies.js:124690
+msgid "This groupchat requires a password"
+msgstr "Questa conversazione di gruppo richiede una password"
+
+#: dist/converse-no-dependencies.js:124691
+msgid "Password: "
+msgstr "Password: "
+
+#. ESM default export
+#: dist/converse-no-dependencies.js:124692
+#: dist/converse-no-dependencies.js:126253
+msgid "Submit"
+msgstr "Invia"
+
+#: dist/converse-no-dependencies.js:125807
+msgid "has gone offline"
+msgstr "si è disconnesso"
+
+#: dist/converse-no-dependencies.js:125809
+msgid "has gone away"
+msgstr "si è allontanato"
+
+#: dist/converse-no-dependencies.js:125811
+msgid "is busy"
+msgstr "è occupato"
+
+#: dist/converse-no-dependencies.js:125813
+msgid "has come online"
+msgstr "ora è in linea"
+
+#. workaround for Prosody which doesn't give type "headline"
+#: dist/converse-no-dependencies.js:125845
+#: dist/converse-no-dependencies.js:125851
+#, javascript-format
+msgid "Notification from %1$s"
+msgstr "Notifica da %1$s"
+
+#: dist/converse-no-dependencies.js:125853
+#: dist/converse-no-dependencies.js:125861
+#: dist/converse-no-dependencies.js:125864
+#, javascript-format
+msgid "%1$s says"
+msgstr "%1$s dice"
+
+#: dist/converse-no-dependencies.js:125973
+msgid "wants to be your contact"
+msgstr "vuole essere un tuo contatto"
+
+#: dist/converse-no-dependencies.js:126050
+#: dist/converse-no-dependencies.js:126060
+msgid "online"
+msgstr "in linea"
+
+#: dist/converse-no-dependencies.js:126052
+msgid "busy"
+msgstr "occupato"
+
+#: dist/converse-no-dependencies.js:126054
+msgid "away for long"
+msgstr "assente da molto"
+
+#: dist/converse-no-dependencies.js:126056
+msgid "away"
+msgstr "assente"
+
+#: dist/converse-no-dependencies.js:126058
+msgid "offline"
+msgstr "non in linea"
+
+#: dist/converse-no-dependencies.js:126254
+msgid "The new passwords must match"
+msgstr "Le nuove password devono corrispondere"
+
+#: dist/converse-no-dependencies.js:126255
+msgid "New password"
+msgstr "Nuova password"
+
+#: dist/converse-no-dependencies.js:126256
+msgid "Confirm new password"
+msgstr "Conferma nuova password"
+
+#: dist/converse-no-dependencies.js:126521
+msgid "Timeout error"
+msgstr "Errore di timeout"
+
+#: dist/converse-no-dependencies.js:126526
+msgid "Your server does not support password reset"
+msgstr "Il tuo server non supporta il reset della password"
+
+#: dist/converse-no-dependencies.js:126531
+msgid ""
+"Your server responded with an unknown error, check the console for details"
+msgstr ""
+"Il server ha risposto con un errore sconosciuto, vedi la console del browser "
+"per i dettagli"
+
+#: dist/converse-no-dependencies.js:126554
+msgid "Timeout error while trying to set your password"
+msgstr "Errore di timeout impostando la password"
+
+#: dist/converse-no-dependencies.js:126556
+msgid "Your server does not allow password reset"
+msgstr "Il tuo server non permette il reset della password"
+
+#: dist/converse-no-dependencies.js:126558
+#: dist/converse-no-dependencies.js:126560
+msgid "You are not allowed to change your password"
+msgstr "Non ti è permesso cambiare password"
+
+#: dist/converse-no-dependencies.js:126563
+msgid "Your new password has been set"
+msgstr "La tua nuova password è stata impostata"
+
+#. *
+#. * @param {import('../modals/profile').default} el
+#.
+#. ESM default export
+#: dist/converse-no-dependencies.js:126631
+msgid "Log out"
+msgstr "Disconnettiti"
+
+#: dist/converse-no-dependencies.js:126682
+msgid "Set status"
+msgstr "Imposta stato"
+
+#: dist/converse-no-dependencies.js:126683
+msgid "Away for long"
+msgstr "Assente da molto"
+
+#: dist/converse-no-dependencies.js:126684
+msgid "Personal status message"
+msgstr "Messaggio personale di stato"
+
+#: dist/converse-no-dependencies.js:126693
+msgid "Clear status message"
+msgstr "Cancella messaggio di stato"
+
+#: dist/converse-no-dependencies.js:126914
+msgid "Save and close"
+msgstr "Salva e chiudi"
+
+#: dist/converse-no-dependencies.js:126915
+msgid ""
+"Use commas to separate multiple roles. Your roles are shown next to your "
+"name on your chat messages."
+msgstr ""
+"Utilizza le virgole per separare più ruoli. I tuoi ruoli sono visualizzati "
+"accanto al tuo nome nei tuoi messaggi della conversazione."
+
+#: dist/converse-no-dependencies.js:126917
+msgid "Status"
+msgstr "Stato"
+
+#: dist/converse-no-dependencies.js:126920
+msgid "Reset Password"
+msgstr "Reimposta password"
+
+#: dist/converse-no-dependencies.js:127281
+msgid "Your Profile"
+msgstr "Il tuo Profilo"
+
+#: dist/converse-no-dependencies.js:127333
+msgid "Sorry, an error happened while trying to save your profile data."
+msgstr ""
+"Scusa, si è verificato un errore durante il salvataggio dei dati del tuo "
+"profilo."
+
+#: dist/converse-no-dependencies.js:127427
+msgid "Profile updated successfully"
+msgstr "Profilo aggiornato con successo"
+
+#: dist/converse-no-dependencies.js:127460
+msgid "Status updated"
+msgstr "Stato aggiornato"
+
+#: dist/converse-no-dependencies.js:127490
+msgid "Are you sure you want to log out?"
+msgstr "Sei sicuro di volerti disconnettere?"
+
+#: dist/converse-no-dependencies.js:127664
+msgid "About"
+msgstr "A proposito"
+
+#: dist/converse-no-dependencies.js:127665
+msgid "Commands"
+msgstr "Comandi"
+
+#: dist/converse-no-dependencies.js:127666
+msgid "Services"
+msgstr "Servizi"
+
+#: dist/converse-no-dependencies.js:127683
+#, javascript-format
+msgid ""
+"%1$s Open Source %2$s XMPP chat client brought to you by %3$s Opkode %2$s"
+msgstr ""
+"Client XMPP %1$s Open Source %2$s sviluppato per voi da %3$s Opkode %2$s"
+
+#: dist/converse-no-dependencies.js:127684
+#, javascript-format
+msgid "%1$s Translate %2$s it into your own language"
+msgstr "%1$s Traducilo %2$s nella tua lingua"
+
+#: dist/converse-no-dependencies.js:127828
+msgid "Settings"
+msgstr "Impostazioni"
+
+#: dist/converse-no-dependencies.js:127881
+#, javascript-format
+msgid "I am %1$s"
+msgstr "Io sono %1$s"
+
+#: dist/converse-no-dependencies.js:127882
+msgid "Update your profile"
+msgstr "Aggiorna il tuo profilo"
+
+#: dist/converse-no-dependencies.js:127883
+msgid "Click to change your chat status"
+msgstr "Clicca per cambiare il tuo stato"
+
+#. ESM default export
+#: dist/converse-no-dependencies.js:128136
+#, javascript-format
+msgid "Download file \"%1$s\""
+msgstr "Scarica file \"%1$s\""
+
+#: dist/converse-no-dependencies.js:128539
+msgid ""
+"Error: could not decrypt a received encrypted file, because it could not be "
+"downloaded"
+msgstr ""
+"Errore: impossibile decriptare il file criptato ricevuto perchè non è stato "
+"possibile scaricarlo"
+
+#: dist/converse-no-dependencies.js:128747
+msgid ""
+"Cannot use end-to-end encryption in this groupchat, either the groupchat has "
+"some anonymity or not all participants support OMEMO."
+msgstr ""
+"Impossibile usare la crittografia end-to-end in questa conversazione di "
+"gruppo, la conversazione è anonima o non tutti i partecipanti supportano "
+"OMEMO."
+
+#: dist/converse-no-dependencies.js:128751
+#, javascript-format
+msgid ""
+"Cannot use end-to-end encryption because %1$s uses a client that doesn't "
+"support OMEMO."
+msgstr ""
+"Impossibile utilizzare la crittografia end-to-end perchè %1$s utilizza un "
+"client che non supporta OMEMO."
+
+#: dist/converse-no-dependencies.js:128768
+msgid "Messages are being sent in plaintext"
+msgstr "I messaggi saranno inviati come testo normale"
+
+#: dist/converse-no-dependencies.js:128769
+msgid "Messages are sent encrypted"
+msgstr "I messaggi vengono inviati cifrati"
+
+#: dist/converse-no-dependencies.js:128772
+msgid ""
+"This groupchat needs to be members-only and non-anonymous in order to "
+"support OMEMO encrypted messages"
+msgstr ""
+"Questa conversazione di gruppo deve essere per soli membri e non anonima per "
+"potere supportare i messaggi cifrati OMEMO"
+
+#: dist/converse-no-dependencies.js:128774
+msgid "OMEMO encryption is not supported"
+msgstr "La crittografia OMEMO non è supportata"
+
+#: dist/converse-no-dependencies.js:128878
+msgid "Trusted"
+msgstr "Fidato"
+
+#: dist/converse-no-dependencies.js:128879
+msgid "Untrusted"
+msgstr "Non fidato"
+
+#: dist/converse-no-dependencies.js:128880
+msgid "Choose which devices you trust for OMEMO encrypted communication"
+msgstr ""
+"Scegli i dispositivi di cui ti fidi per la comunicazione crittografata OMEMO"
+
+#: dist/converse-no-dependencies.js:128885
+#: dist/converse-no-dependencies.js:132189
+msgid "Device ID"
+msgstr "ID dispositivo"
+
+#. *
+#. * @param {import('../fingerprints').Fingerprints} el
+#.
+#. ESM default export
+#: dist/converse-no-dependencies.js:128893
+msgid "OMEMO Fingerprints"
+msgstr "Impronte OMEMO"
+
+#: dist/converse-no-dependencies.js:128894
+msgid "No OMEMO-enabled devices found"
+msgstr "Nessun dispositivo OMEMO abilitato trovato"
+
+#: dist/converse-no-dependencies.js:128896
+msgid "Show inactive devices"
+msgstr "Mostra dispositivi inattivi"
+
+#: dist/converse-no-dependencies.js:132158
+msgid "Checkbox for selecting the following fingerprint"
+msgstr "Casella di controllo per selezionare le impronte seguenti"
+
+#: dist/converse-no-dependencies.js:132162
+msgid "Device without a fingerprint"
+msgstr "Dispositivo senza un'impronta"
+
+#: dist/converse-no-dependencies.js:132163
+msgid "Checkbox for selecting the following device"
+msgstr "Casella per selezionare il seguente dispositivo"
+
+#: dist/converse-no-dependencies.js:132173
+msgid "Other OMEMO-enabled devices"
+msgstr "Altri dispositivi abilitati OMEMO"
+
+#: dist/converse-no-dependencies.js:132174
+msgid "Checkbox to select fingerprints of all other OMEMO devices"
+msgstr ""
+"Casella di controllo per selezionare le impronte di tutti gli altri "
+"dispositivi OMEMO"
+
+#: dist/converse-no-dependencies.js:132175
+msgid "Remove checked devices and close"
+msgstr "Rimuovi dispositivi selezionati e chiudi"
+
+#: dist/converse-no-dependencies.js:132176
+msgid "Select all"
+msgstr "Seleziona tutto"
+
+#: dist/converse-no-dependencies.js:132185
+msgid "This device"
+msgstr "Questo dispositivo"
+
+#: dist/converse-no-dependencies.js:132186
+msgid "OMEMO fingerprint"
+msgstr "Impronta digitale OMEMO"
+
+#: dist/converse-no-dependencies.js:132187
+msgid "Generate new keys and fingerprint"
+msgstr "Genera nuove chiavi e impronte"
+
+#: dist/converse-no-dependencies.js:132528
+msgid "Sorry, an error occurred while trying to remove the devices."
+msgstr "Scusa, si è verificato un errore durante la rimozione dei dispositivi."
+
+#: dist/converse-no-dependencies.js:132561
+msgid ""
+"Are you sure you want to generate new OMEMO keys? This will remove your old "
+"keys and all previously encrypted messages will no longer be decryptable on "
+"this device."
+msgstr ""
+"Sei sicuro di voler generare delle nuove chiavi OMEMO? Questo rimuoverà le "
+"tue vecchie chiavi, e tutti i messaggi criptati in precedenza non saranno "
+"più decrittabili su questo dispositivo."
+
+#. ESM default export
+#: dist/converse-no-dependencies.js:133291
+#: dist/converse-no-dependencies.js:133762
+msgid "Already have a chat account?"
+msgstr "Hai già un account?"
+
+#: dist/converse-no-dependencies.js:133292
+#: dist/converse-no-dependencies.js:133763
+msgid "Go back to login"
+msgstr "Torna al login"
+
+#. *
+#. * @param {import('../form').default} el
+#.
+#. ESM default export
+#: dist/converse-no-dependencies.js:133353
+msgid "Choose a different provider"
+msgstr "Scegli un altro fornitore"
+
+#: dist/converse-no-dependencies.js:133354
+msgid "Account Registration:"
+msgstr "Registrazione account:"
+
+#: dist/converse-no-dependencies.js:133355
+#: dist/converse-no-dependencies.js:133720
+#: dist/converse-no-dependencies.js:133723
+msgid "Register"
+msgstr "Registrati"
+
+#: dist/converse-no-dependencies.js:133696
+msgid "XMPP Compliance"
+msgstr ""
+
+#: dist/converse-no-dependencies.js:133696
+#, fuzzy
+msgid "Free of charge"
+msgstr "ruolo cambiato"
+
+#: dist/converse-no-dependencies.js:133696
+msgid "Yes"
+msgstr ""
+
+#: dist/converse-no-dependencies.js:133696
+msgid "No"
+msgstr ""
+
+#: dist/converse-no-dependencies.js:133696
+msgid "Company"
+msgstr ""
+
+#: dist/converse-no-dependencies.js:133696
+msgid "Professional hosting"
+msgstr ""
+
+#: dist/converse-no-dependencies.js:133696
+#, fuzzy
+msgid "Password reset"
+msgstr "Password non corretta"
+
+#: dist/converse-no-dependencies.js:133696
+msgid "Legal notice"
+msgstr ""
+
+#: dist/converse-no-dependencies.js:133696
+#, fuzzy
+msgid "Online since"
+msgstr "Utenti in linea"
+
+#: dist/converse-no-dependencies.js:133696
+#, fuzzy
+msgid "Message archive storage time"
+msgstr "Archiviazione Messaggi"
+
+#: dist/converse-no-dependencies.js:133696
+#, fuzzy, javascript-format
+msgid "%1$s days"
+msgstr "%1$s dice"
+
+#: dist/converse-no-dependencies.js:133696
+msgid "File upload size limit"
+msgstr ""
+
+#: dist/converse-no-dependencies.js:133696
+msgid "File upload storage time"
+msgstr ""
+
+#: dist/converse-no-dependencies.js:133752
+msgid "With these providers you can register directly inside this app."
+msgstr ""
+
+#: dist/converse-no-dependencies.js:133752
+msgid "For these providers, you'll need to register externally via a web page."
+msgstr ""
+
+#: dist/converse-no-dependencies.js:133760
+msgid "Create your account"
+msgstr "Crea il tuo account"
+
+#: dist/converse-no-dependencies.js:133771
+msgid "Tip: A list of public XMPP providers is available"
+msgstr "Suggerimento: È disponibile un elenco di fornitori XMPP pubblici"
+
+#: dist/converse-no-dependencies.js:133772
+msgid "here"
+msgstr "qui"
+
+#: dist/converse-no-dependencies.js:133773
+msgid "Fetch registration form"
+msgstr "Recupera modulo di registrazione"
+
+#: dist/converse-no-dependencies.js:133777
+msgid "Please enter the XMPP provider to register with:"
+msgstr ""
+"Per favore inserisci il fornitore del servizio XMPP con cui registrarti:"
+
+#: dist/converse-no-dependencies.js:133777
+#, fuzzy
+msgid "e.g. https://example.org/http-bind"
+msgstr "es. wss://esempio.org/xmpp-websocket"
+
+#. Show the categorized provider list
+#: dist/converse-no-dependencies.js:133780
+#, fuzzy
+msgid "Choose an XMPP provider to register with:"
+msgstr ""
+"Per favore inserisci il fornitore del servizio XMPP con cui registrarti:"
+
+#: dist/converse-no-dependencies.js:133782
+msgid "Browse all providers"
+msgstr ""
+
+#: dist/converse-no-dependencies.js:134189
+msgid "Sorry, we're unable to connect to your chosen provider."
+msgstr "Scusa, non siamo in grado di connetterci al fornitore che hai scelto."
+
+#: dist/converse-no-dependencies.js:134201
+msgid ""
+"Sorry, the given provider does not support in band account registration. "
+"Please try with a different provider."
+msgstr ""
+"Scusa, il fornitore specificato non supporta la registrazione di account da "
+"remoto. Per favore prova con un altro fornitore."
+
+#: dist/converse-no-dependencies.js:134319
+msgid "Invalid connection URL, only HTTPS and WSS accepted"
+msgstr "URL di connessione non valido, accettati solo HTTPS e WSS"
+
+#: dist/converse-no-dependencies.js:134391
+msgid "Now logging you in"
+msgstr "Ora ti stiamo facendo accedere"
+
+#: dist/converse-no-dependencies.js:134393
+msgid "Registered successfully"
+msgstr "Registrazione riuscita"
+
+#: dist/converse-no-dependencies.js:134482
+#: dist/converse-no-dependencies.js:134489
+msgid "Registration failed."
+msgstr "Registrazione fallita."
+
+#: dist/converse-no-dependencies.js:134482
+msgid "Please try a different username."
+msgstr "Prova un nome utente diverso."
+
+#: dist/converse-no-dependencies.js:134493
+msgid ""
+"The provider rejected your registration attempt. Please check the values you "
+"entered for correctness."
+msgstr ""
+"Il provider ha respinto il tentativo di registrazione. Per favore controlla "
+"che i dati inseriti siano corretti."
+
+#: dist/converse-no-dependencies.js:134815
+msgid "Create an account"
+msgstr "Crea un account"
+
+#: dist/converse-no-dependencies.js:134816
+msgid "Don't have a chat account?"
+msgstr "Non hai un account?"
+
+#: dist/converse-no-dependencies.js:134871
+msgid " e.g. conversejs.org"
+msgstr " es. conversejs.org"
+
+#: dist/converse-no-dependencies.js:135321
+msgid "This field is required"
+msgstr "Questo campo è richiesto"
+
+#. *
+#. * @param {import('../add-muc.js').default} el
+#.
+#. ESM default export
+#: dist/converse-no-dependencies.js:135327
+msgid "Join"
+msgstr "Unisciti"
+
+#: dist/converse-no-dependencies.js:135330
+msgid "Groupchat name"
+msgstr "Nome conversazione di gruppo"
+
+#: dist/converse-no-dependencies.js:135332
+msgid "Groupchat name or address"
+msgstr "Nome o indirizzo della chat di gruppo"
+
+#: dist/converse-no-dependencies.js:135683
+msgid "Enter a new Groupchat"
+msgstr "Entra in una nuova Conversazione di gruppo"
+
+#: dist/converse-no-dependencies.js:135800
+msgid "Invalid groupchat address, it cannot be empty."
+msgstr "Indirizzo di chat di gruppo non valido, non può essere vuoto."
+
+#: dist/converse-no-dependencies.js:135807
+msgid "Invalid groupchat address, a forward slash is not allowed."
+msgstr "Indirizzo di chat di gruppo non valido, lo slash non è consentito."
+
+#: dist/converse-no-dependencies.js:135814
+msgid "Invalid groupchat address, more than one @ sign is not allowed."
+msgstr ""
+"Indirizzo di chat di gruppo non valido, non è consentito più di un simbolo @."
+
+#: dist/converse-no-dependencies.js:135820
+msgid "Invalid groupchat address, it cannot start or end with an @ sign."
+msgstr ""
+"Indirizzo di chat di gruppo non valido, non può iniziare o terminare con il "
+"simbolo @."
+
+#: dist/converse-no-dependencies.js:135836
+msgid ""
+"No default groupchat service found. You'll need to specify the full address, "
+"for example room@conference.example.org"
+msgstr ""
+"Nessun servizio di chat di gruppo predefinito trovato. Dovrai specificare "
+"l'indirizzo completo, ad esempio stanza@conferenza.esempio.org"
+
+#: dist/converse-no-dependencies.js:135851
+msgid "Groupchat id is invalid."
+msgstr "L'ID della conversazione di gruppo non è valido."
+
+#. ESM default export
+#: dist/converse-no-dependencies.js:136021
+msgid "Description:"
+msgstr "Descrizione:"
+
+#: dist/converse-no-dependencies.js:136022
+msgid "Groupchat XMPP Address:"
+msgstr "Indirizzo XMPP del gruppo:"
+
+#: dist/converse-no-dependencies.js:136023
+msgid "Participants:"
+msgstr "Partecipanti:"
+
+#: dist/converse-no-dependencies.js:136024
+msgid "Features:"
+msgstr "Funzionalità:"
+
+#: dist/converse-no-dependencies.js:136025
+msgid "Requires authentication"
+msgstr "Richiede autenticazione"
+
+#: dist/converse-no-dependencies.js:136027
+msgid "Requires an invitation"
+msgstr "Richiede un invito"
+
+#: dist/converse-no-dependencies.js:136029
+msgid "Non-anonymous"
+msgstr "Non anonima"
+
+#: dist/converse-no-dependencies.js:136031
+msgid "Permanent"
+msgstr "Permanente"
+
+#: dist/converse-no-dependencies.js:136035
+msgid "Unmoderated"
+msgstr "Non moderata"
+
+#: dist/converse-no-dependencies.js:136120
+msgid "Show groupchats"
+msgstr "Mostra conversazioni di gruppo"
+
+#: dist/converse-no-dependencies.js:136121
+msgid "Server address"
+msgstr "Indirizzo del server"
+
+#: dist/converse-no-dependencies.js:136321
+msgid "conference.example.org"
+msgstr "conferenza.esempio.org"
+
+#: dist/converse-no-dependencies.js:136342
+msgid "Query for Groupchats"
+msgstr "Interroga per Conversazioni di gruppo"
+
+#: dist/converse-no-dependencies.js:136387
+msgid "Groupchats found"
+msgstr "Conversazioni di gruppo trovate"
+
+#: dist/converse-no-dependencies.js:136395
+msgid "No groupchats found"
+msgstr "Nessuna conversazione di gruppo trovata"
+
+#: dist/converse-no-dependencies.js:136645
+msgid "Leave this groupchat"
+msgstr "Lascia questa conversazione di gruppo"
+
+#: dist/converse-no-dependencies.js:136658
+msgid "Click to hide these rooms"
+msgstr "Clicca per nascondere queste stanze"
+
+#: dist/converse-no-dependencies.js:136711
+msgid "Click to toggle the list of open groupchats"
+msgstr "Clicca per aprire/chiudere l'elenco delle conversazioni di gruppo"
+
+#: dist/converse-no-dependencies.js:136712
+msgid "Groupchats"
+msgstr "Conversazioni di gruppo"
+
+#: dist/converse-no-dependencies.js:136713
+msgid "Query server"
+msgstr "Richiesta al server"
+
+#: dist/converse-no-dependencies.js:136714
+msgid "Add groupchat"
+msgstr "Aggiungi conversazione di gruppo"
+
+#: dist/converse-no-dependencies.js:137093
+#, javascript-format
+msgid "Are you sure you want to leave the groupchat %1$s?"
+msgstr "Sei sicuro di voler lasciare la conversazione di gruppo \"%1$s\"?"
+
+#: dist/converse-no-dependencies.js:137755
+msgid "This contact is busy"
+msgstr "Questo contatto è occupato"
+
+#: dist/converse-no-dependencies.js:137756
+msgid "This contact is online"
+msgstr "Questo contatto è in linea"
+
+#: dist/converse-no-dependencies.js:137757
+msgid "This contact is offline"
+msgstr "Questo contatto non è in linea"
+
+#: dist/converse-no-dependencies.js:137758
+msgid "This contact is unavailable"
+msgstr "Questo contatto non è disponibile"
+
+#: dist/converse-no-dependencies.js:137759
+msgid "This contact is away for an extended period"
+msgstr "Questo contatto è lontano dal dispositivo da un lungo periodo"
+
+#: dist/converse-no-dependencies.js:137760
+msgid "This contact is away"
+msgstr "Questo contatto è lontano dal dispositivo"
+
+#: dist/converse-no-dependencies.js:137876
+#, javascript-format
+msgid "Click to remove %1$s as a contact"
+msgstr "Clicca per rimuovere %1$s dai contatti"
+
+#: dist/converse-no-dependencies.js:137885
+#, javascript-format
+msgid "Click to show more details about %1$s"
+msgstr "Clicca per visualizzare maggiori dettagli su %1$s"
+
+#: dist/converse-no-dependencies.js:137913
+msgid "Click to chat with yourself"
+msgstr "Clicca per chattare con te stesso"
+
+#: dist/converse-no-dependencies.js:137913
+#: dist/converse-no-dependencies.js:138005
+#: dist/converse-no-dependencies.js:138117
+#, javascript-format
+msgid "Click to chat with %1$s (XMPP address: %2$s)"
+msgstr "Clicca per parlare con %1$s (indirizzo XMPP: %2$s)"
+
+#: dist/converse-no-dependencies.js:138003
+#, javascript-format
+msgid "Click to accept the contact request from %1$s (XMPP address: %2$s)"
+msgstr ""
+"Fare clic per accettare la richiesta di contatto da %1$s (indirizzo XMPP: "
+"%2$s)"
+
+#: dist/converse-no-dependencies.js:138004
+#, javascript-format
+msgid "Click to decline the contact request from %1$s (XMPP address: %2$s)"
+msgstr ""
+"Fai clic per rifiutare la richiesta di contatto da %1$s (indirizzo XMPP: "
+"%2$s)"
+
+#: dist/converse-no-dependencies.js:138009
+msgid "Accept as contact"
+msgstr "Accetta come contatto"
+
+#: dist/converse-no-dependencies.js:138105
+#, javascript-format
+msgid "Click to add %1$s as a contact"
+msgstr "Fai clic per aggiungere %1$s come contatto"
+
+#: dist/converse-no-dependencies.js:138108
+msgid "Save as contact"
+msgstr "Salva come contatto"
+
+#. *
+#. * @param {import('../add-contact.js').default} el
+#.
+#. ESM default export
+#: dist/converse-no-dependencies.js:138715
+#: dist/converse-no-dependencies.js:141323
+msgid "Add"
+msgstr "Aggiungi"
+
+#: dist/converse-no-dependencies.js:138722
+msgid "Search name or XMPP address"
+msgstr "Cerca nome o indirizzo XMPP"
+
+#: dist/converse-no-dependencies.js:139017
+msgid "Add a Contact"
+msgstr "Aggiungi un Contatto"
+
+#: dist/converse-no-dependencies.js:139031
+msgid "This contact has already been added"
+msgstr "Questo contatto è già stato aggiunto"
+
+#: dist/converse-no-dependencies.js:139056
+msgid "Sorry, something went wrong while adding the contact"
+msgstr "Spiacenti, si è verificato un problema durante l'aggiunta del contatto"
+
+#: dist/converse-no-dependencies.js:139065
+msgid "Contact added successfully"
+msgstr "Contatto aggiunto con successo"
+
+#: dist/converse-no-dependencies.js:139097
+msgid ""
+"Invalid value for the name and XMPP address. Please use the format \"Name "
+"<username@example.org>\"."
+msgstr ""
+"Valore non valido per il nome e l'indirizzo XMPP. Utilizzare il formato "
+"\"Nome <nomeutente@esempio.org>\"."
+
+#: dist/converse-no-dependencies.js:139485
+msgid "Sorry, something went wrong while accepting the contact request"
+msgstr ""
+"Spiacenti, si è verificato un problema durante l'accettazione della "
+"richiesta di contatto"
+
+#: dist/converse-no-dependencies.js:139497
+msgid "Successfully accepted the contact request"
+msgstr "La richiesta di contatto è stata accettata con successo"
+
+#. *
+#. * @param {import('../new-chat.js').default} el
+#.
+#. ESM default export
+#: dist/converse-no-dependencies.js:139553
+msgid "Start Chat"
+msgstr "Avvia chat"
+
+#: dist/converse-no-dependencies.js:139814
+#: dist/converse-no-dependencies.js:140822
+msgid "Start a new chat"
+msgstr "Avvia una nuova chat"
+
+#: dist/converse-no-dependencies.js:139862
+msgid "Sorry, something went wrong"
+msgstr "Spiacenti, qualcosa è andato storto"
+
+#: dist/converse-no-dependencies.js:140004
+#, javascript-format
+msgid "%1$s blocked users shown"
+msgstr "%1$s utenti bloccati mostrati"
+
+#: dist/converse-no-dependencies.js:140004
+msgid "Unblock selected users"
+msgstr "Sblocca gli utenti selezionati"
+
+#: dist/converse-no-dependencies.js:140004
+msgid "Filter blocked users"
+msgstr "Filtra gli utenti bloccati"
+
+#: dist/converse-no-dependencies.js:140010
+msgid "clear"
+msgstr "cancella"
+
+#: dist/converse-no-dependencies.js:140012
+msgid "Select All"
+msgstr "Seleziona tutto"
+
+#: dist/converse-no-dependencies.js:140023
+msgid "No blocked XMPP addresses"
+msgstr "Nessun indirizzo XMPP bloccato"
+
+#: dist/converse-no-dependencies.js:140412
+msgid "Blocklist"
+msgstr "Lista nera"
+
+#: dist/converse-no-dependencies.js:140439
+#, javascript-format
+msgid "Successfully unblocked %1$s XMPP addresses"
+msgstr "Sbloccati con successo %1$s indirizzi XMPP"
+
+#: dist/converse-no-dependencies.js:140439
+msgid "Successfully unblocked one XMPP address"
+msgstr "Sbloccato con successo un indirizzo XMPP"
+
+#. ESM default export
+#: dist/converse-no-dependencies.js:140574
+msgid "Click to hide these contacts"
+msgstr "Clicca per nascondere questi contatti"
+
+#: dist/converse-no-dependencies.js:140646
+msgid "Filter by contact name"
+msgstr "Filtra per nome del contatto"
+
+#: dist/converse-no-dependencies.js:140647
+msgid "Filter by group name"
+msgstr "Filtra per nome del gruppo"
+
+#: dist/converse-no-dependencies.js:140650
+msgid "Unread"
+msgstr "Non letto"
+
+#. *
+#. * @param {import('../rosterview').default} el
+#.
+#. ESM default export
+#: dist/converse-no-dependencies.js:140819
+msgid "Contacts"
+msgstr "Contatti"
+
+#: dist/converse-no-dependencies.js:140820
+msgid "Click to toggle contacts"
+msgstr "Clicca per mostrare/nascondere i contatti"
+
+#: dist/converse-no-dependencies.js:140821
+msgid "Add a contact"
+msgstr "Aggiungi un contatto"
+
+#: dist/converse-no-dependencies.js:140823
+msgid "Show block list"
+msgstr "Mostra lista nera"
+
+#: dist/converse-no-dependencies.js:140859
+msgid "Re-sync contacts"
+msgstr "Ri-sincronizza contatti"
+
+#. *
+#. * @param {import('../approval-alert').default} el
+#.
+#. ESM default export
+#: dist/converse-no-dependencies.js:141284
+#, javascript-format
+msgid "%1$s would like to be your contact"
+msgstr "%1$s vorrebbe essere un tuo contatto"
+
+#: dist/converse-no-dependencies.js:141286
+msgid "Approve"
+msgstr "Approva"
+
+#: dist/converse-no-dependencies.js:141288
+msgid "Deny"
+msgstr "Nega"
+
+#. *
+#. * @param {import('../approval-alert').default} el
+#.
+#. ESM default export
+#: dist/converse-no-dependencies.js:141321
+#, javascript-format
+msgid "Would you like to add %1$s as a contact?"
+msgstr "Vuoi aggiungere %1$s come contatto?"
+
+#: dist/converse-no-dependencies.js:141325
+msgid "Dismiss"
+msgstr "Abbandona"
+
+#~ msgid "This device's OMEMO fingerprint"
+#~ msgstr "L'impronta OMEMO di questo dispositivo"
+
+#~ msgid "An error occurred while querying for archived messages."
+#~ msgstr "Si è verificato un errore cercando messaggi archiviati."
+
+#~ msgid "Chat Contacts"
+#~ msgstr "Contatti"
+
+#~ msgid "Toggle chat"
+#~ msgstr "Attiva/disattiva conversazione"
+
+#~ msgid "Change chat status"
+#~ msgstr "Cambia il tuo stato"
+
+#, fuzzy
+#~ msgid "Are you sure you want to block this user?"
+#~ msgstr "Sei sicuro di volerti disconnettere?"
+
+#, javascript-format
+#~ msgid "Sorry, we could not connect to the XMPP host with domain: %1$s"
+#~ msgstr ""
+#~ "Spiacente, impossibile connettersi all'host XMPP con il dominio: %1$s"
+
+#, javascript-format
+#~ msgid "Error: timeout while fetching %1s list for MUC %2s"
+#~ msgstr "Errore: timeout durante il recupero della lista %1s per MUC %2s"
+
+#, javascript-format
+#~ msgid "Error: not allowed to fetch %1s list for MUC %2s"
+#~ msgstr "Errore: non è permesso recuperare la lista %1s per il MUC %2s"
+
+#~ msgid "Log in here"
+#~ msgstr "Accedi qui"
+
+#, fuzzy, javascript-format
+#~ msgid "Click to add %1$s to your roster"
+#~ msgstr "Clicca per menzionare %1$s nel tuo messaggio."
+
+#~ msgid "Sorry, could not find a contact with that name"
+#~ msgstr "Scusa, non è stato possibile trovare un contatto con quel nome"
+
+#~ msgid "Error: couldn't register new nickname in members only room"
+#~ msgstr ""
+#~ "Errore: impossibile registrare un nuovo nickname nella stanza per soli "
+#~ "membri"
+
+#~ msgid ""
+#~ "Can't register your nickname in this groupchat, it doesn't support "
+#~ "registration."
+#~ msgstr ""
+#~ "Non ti è permesso registrare il tuo soprannome in questa conversazione di "
+#~ "gruppo, non supporta la registrazione."
+
+#~ msgid ""
+#~ "Can't register your nickname in this groupchat, invalid data form "
+#~ "supplied."
+#~ msgstr ""
+#~ "Non ti è permesso registrare il tuo soprannome in questa conversazione di "
+#~ "gruppo, è stato fornito un modulo di dati non valido."
+
+#~ msgid "Sorry, something went wrong while trying to save your bookmark."
+#~ msgstr ""
+#~ "Scusa, qualcosa è andato storto durante il salvataggio del tuo segnalibro."
+
+#~ msgid "OK"
+#~ msgstr "OK"
+
+#~ msgid "Bookmark this groupchat"
+#~ msgstr "Aggiungi ai segnalibri questa conversazione di gruppo"
+
+#~ msgid "The name for this bookmark:"
+#~ msgstr "Nome per questo segnalibro:"
+
+#~ msgid "Refresh"
+#~ msgstr "Aggiorna"
+
+#, javascript-format
+#~ msgid "Sorry, there was an error while trying to remove %1$s as a contact."
+#~ msgstr ""
+#~ "Scusa, si è verificato un errore durante il tentativo di rimozione di "
+#~ "%1$s come contatto."
+
+#~ msgid "This groupchat is bookmarked"
+#~ msgstr "Questa conversazione è nei segnalibri"
+
+#~ msgid "name@conference.example.org"
+#~ msgstr "nome@conferenza.esempio.org"
+
+#~ msgid "Minimized"
+#~ msgstr "Ridotto"
+
+#~ msgid "Hide sidebar"
+#~ msgstr "Nascondi barra laterale"
+
+#, javascript-format
+#~ msgid "Groupchat info for %1$s"
+#~ msgstr "Informazioni della conversazione di gruppo per %1$s"
+
+#~ msgid "Query for groupchats"
+#~ msgstr "Interroga per conversazioni di gruppo"
+
+#~ msgid "Show bookmarked groupchats"
+#~ msgstr "Mostra chat di gruppo nei segnalibri"
+
+#~ msgid "The connection has dropped, attempting to reconnect."
+#~ msgstr "La connessione è caduta, attendi la riconnessione."
+
+#~ msgid "Roles"
+#~ msgstr "Ruoli"
+
+#~ msgid "Hold tight, we're fetching the registration form…"
+#~ msgstr "Tieniti forte, stiamo recuperando il modulo di registrazione…"
+
+#, javascript-format
+#~ msgid ""
+#~ "Something went wrong while establishing a connection with \"%1$s\". Are "
+#~ "you sure it exists?"
+#~ msgstr ""
+#~ "Qualcosa è andato storto durante la connessione con “%1$s”. Sei sicuro "
+#~ "che esista?"
+
+#~ msgid "Unbookmark"
+#~ msgstr "Elimina il segnalibro"
+
+#~ msgid "Click to toggle the bookmarks list"
+#~ msgstr "Clicca per aprire/chiudere l'elenco dei segnalibri"
+
+#~ msgid "Contact name"
+#~ msgstr "Nome del contatto"
+
+#~ msgid "Optional nickname"
+#~ msgstr "Soprannome opzionale"
+
+#~ msgid "The explanation given is: \"%1$s\"."
+#~ msgstr "La spiegazione data è: \"%1$s\"."
+
+#~ msgid "Show URL previews"
+#~ msgstr "Mostra anteprima URL"
+
+#~ msgid "Hide URL previews"
+#~ msgstr "Nascondi anteprime URL"
+
+#~ msgid "Show URL preview"
+#~ msgstr "Mostra anteprima URL"
+
+#~ msgid "Hide URL preview"
+#~ msgstr "Nascondi anteprima URL"
+
+#~ msgid "You have been banned from this groupchat."
+#~ msgstr "Sei stato bandito da questa conversazione di gruppo."
+
+#~ msgid "Download audio file \"%1$s\""
+#~ msgstr "Scarica file audio \"%1$s\""
+
+#~ msgid "Download image file \"%1$s\""
+#~ msgstr "Scarica immagine \"%1$s\""
+
+#~ msgid "Hide the list of participants"
+#~ msgstr "Nascondi la lista dei partecipanti"
+
+#~ msgid "Groupchat address (JID)"
+#~ msgstr "Indirizzo conversazione di gruppo (JID)"
+
+#~ msgid "Encrypted message received"
+#~ msgstr "Messaggio cifrato ricevuto"
+
+#~ msgid "Your avatar image"
+#~ msgstr "La tua immagine di profilo"
+
+#~ msgid "XMPP Address (JID)"
+#~ msgstr "Indirizzo XMPP (JID)"
+
+#~ msgid "Groupchat Address (JID):"
+#~ msgstr "Indirizzo conversazione di gruppo (JID):"
+
+#~ msgid "No message history available."
+#~ msgstr "Nessuna cronologia del messaggio disponibile."
+
+#, fuzzy
+#~ msgid "this.model Retraction"
+#~ msgstr "Ritiro Messaggio"
+
+#, fuzzy
+#~ msgid "Sorry, you're not allowed to retract this this.model"
+#~ msgstr "Scusa, non ti è consentito di ritirare questo messaggio"
+
+#~ msgid "%1$s has exited the room due to a technical issue"
+#~ msgstr "%1$s ha abbandonato la stanza per un problema tecnico"
+
+#~ msgid "Hide occupants"
+#~ msgstr "Nascondi gli occupanti"
+
+#~ msgid "Show occupants"
+#~ msgstr "Mostra gli occupanti"
+
+#~ msgid "Edit this message"
+#~ msgstr "Modifica questo messaggio"
+
+#~ msgid "Retract this message"
+#~ msgstr "Ritira questo messaggio"
+
+#~ msgid "Sorry, an error occurred:"
+#~ msgstr "Scusa, si é verificato un errore:"
+
+#~ msgid "Clear all messages"
+#~ msgstr "Pulisci tutti i messaggi"
+
+#~ msgid "You can run the following commands"
+#~ msgstr "Puoi eseguire i seguenti comandi"
+
+#~ msgid "Typing from another device"
+#~ msgstr "Scrivendo da un altro dispositivo"
+
+#~ msgid "Stopped typing on the other device"
+#~ msgstr "Ha smesso di scrivere sull'altro dispositivo"
+
+#~ msgid "Close this chat box"
+#~ msgstr "Chiudi questa finestra di conversazione"
+
+#~ msgid "Close and leave this groupchat"
+#~ msgstr "Chiudi e lascia questa conversazione di gruppo"
+
+#~ msgid "%1$s has left and re-entered the groupchat. \"%2$s\""
+#~ msgstr ""
+#~ "%1$s ha lasciato ed è rientrato nella conversazione di gruppo. \"%2$s\""
+
+#~ msgid "%1$s has left and re-entered the groupchat"
+#~ msgstr "%1$s ha lasciato ed è rientrato nella conversazione di gruppo"
+
+#~ msgid "%1$s has entered the groupchat. \"%2$s\""
+#~ msgstr "%1$s è entrato nella conversazione di gruppo. \"%2$s\""
+
+#~ msgid "%1$s has entered and left the groupchat. \"%2$s\""
+#~ msgstr "%1$s è entrato ed ha lasciato la conversazione di gruppo. \"%2$s\""
+
+#~ msgid "%1$s has entered and left the groupchat"
+#~ msgstr "%1$s è entrato ed ha lasciato la conversazione di gruppo"
+
+#~ msgid "%1$s has left the groupchat. \"%2$s\""
+#~ msgstr "%1$s ha lasciato la conversazione di gruppo. \"%2$s\""
+
+#~ msgid "Full Name:"
+#~ msgstr "Nome Completo:"
+
+#~ msgid "XMPP Address:"
+#~ msgstr "Indirizzo XMPP:"
+
+#~ msgid "Nickname:"
+#~ msgstr "Soprannome:"
+
+#~ msgid "URL:"
+#~ msgstr "URL:"
+
+#~ msgid "Email:"
+#~ msgstr "Email:"
+
+#~ msgid "Role:"
+#~ msgstr "Ruolo:"
+
+#~ msgid "password"
+#~ msgstr "password"
+
+#~ msgid "this groupchat is restricted to members only"
+#~ msgstr "questa conversazione di gruppo è ristretta ai soli membri"
+
+#~ msgid "Download"
+#~ msgstr "Scarica"
+
+#~ msgid "Send"
+#~ msgstr "Invia"
+
+#~ msgid "Remove this bookmark"
+#~ msgstr "Rimuovi questo segnalibro"
+
+#~ msgid ""
+#~ "You are about to invite %1$s to the groupchat \"%2$s\". You may "
+#~ "optionally include a message, explaining the reason for the invitation."
+#~ msgstr ""
+#~ "Stai per invitare %1$s alla conversazione di gruppo \"%2$s\". "
+#~ "Facoltativamente puoi includere  anche un messaggio, spiegando le "
+#~ "motivazioni per l'invito."
+
+#~ msgid "Download video file \"%1$s\""
+#~ msgstr "Scarica file video \"%1$s\""
+
+#~ msgid "You need to provide a nickname"
+#~ msgstr "Devi fornire un soprannome"
+
+#~ msgid "1111"
+#~ msgstr "1111"
+
+#~ msgid "2222"
+#~ msgstr "2222"
+
+#~ msgid "3333"
+#~ msgstr "3333"
+
+#~ msgid "4444"
+#~ msgstr "4444"
+
+#~ msgid "hello world"
+#~ msgstr "ciao mondo"
+
+#~ msgid "%1$s is no longer a permanent member of this groupchat"
+#~ msgstr "%1$s non è più un membro permanente di questa chat di gruppo"
+
+#~ msgid "Ban user from groupchat"
+#~ msgstr "Escludi l'utente dalla chat di gruppo"
+
+#~ msgid "Revoke user's membership"
+#~ msgstr "Revoca la membership dell'utente"
+
+#~ msgid "No nickname was specified."
+#~ msgstr "Nessun nickname specificato."
+
+#~ msgid "You cannot add yourself as a contact"
+#~ msgstr "Non puoi aggiungerti come contatto"
+
+#~ msgid "Error: the groupchat %1$s does not exist."
+#~ msgstr "Errore: la chat di gruppo %1$s non esiste."
+
+#~ msgid "Destroy groupchat"
+#~ msgstr "Distruggi la chat di gruppo"
+
+#~ msgid "XMPP Username:"
+#~ msgstr "Username XMPP:"
+
+#~ msgid "%1$s is now an "
+#~ msgstr "%1$s è ora un "
+
+#~ msgid "This groupchat is not being moderated"
+#~ msgstr "Questa chat di gruppo non è moderata"
+
+#~ msgid "Jabber ID"
+#~ msgstr "ID Jabber"
+
+#~ msgid "Personal message"
+#~ msgstr "Messaggio personale"
+
+#~ msgid "Log in with %1$s"
+#~ msgstr "Entra con %1$s"
+
+#~ msgid "Room address (JID)"
+#~ msgstr "Indirizzo stanza (JID)"
+
+#~ msgid "This room requires a password before entry"
+#~ msgstr "Questa stanza richiede una password"
+
+#~ msgid "This room does not require a password upon entry"
+#~ msgstr "Questa stanza non richiede una password"
+
+#~ msgid "This room is not publicly searchable"
+#~ msgstr "Questa stanza non è ricercabile pubblicamente"
+
+#~ msgid "This room is publicly searchable"
+#~ msgstr "Questa stanza è pubblicamente ricercabile"
+
+#~ msgid "this room is restricted to members only"
+#~ msgstr "questa stanza è ristretta ai soli membri"
+
+#~ msgid "Anyone can join this room"
+#~ msgstr "Chiunque può collegarsi a questa stanza"
+
+#~ msgid "This room persists even if it's unoccupied"
+#~ msgstr "Questa stanza rimane anche se è inoccupata"
+
+#~ msgid "This room will disappear once the last person leaves"
+#~ msgstr "Questa stanza sparirà una volta che non ci saranno più utenti"
+
+#~ msgid "All other room occupants can see your XMPP username"
+#~ msgstr ""
+#~ "Tutti gli occupanti della stanza possono vedere il tuo nome utente XMPP"
+
+#~ msgid "This room is being moderated"
+#~ msgstr "Questa stanza è moderata"
+
+#~ msgid "Add a new room"
+#~ msgstr "Aggiungi una nuova stanza"
+
+#~ msgid "Query for rooms"
+#~ msgstr "Richiesta stanze"
+
+#~ msgid "Open room"
+#~ msgstr "Stanza aperta"
+
+#~ msgid "Chatrooms"
+#~ msgstr "Stanze per Chat"
+
+#~ msgid "Open Rooms"
+#~ msgstr "Stanze aperte"
+
+#~ msgid "Re-establishing encrypted session"
+#~ msgstr "Ristabilisci sessione criptata"
+
+#~ msgid "Generating private key."
+#~ msgstr "Generazione chiave private in corso."
+
+#~ msgid "Your browser might become unresponsive."
+#~ msgstr "Il tuo browser potrebbe bloccarsi."
+
+#~ msgid ""
+#~ "Authentication request from %1$s\n"
+#~ "\n"
+#~ "Your chat contact is attempting to verify your identity, by asking you "
+#~ "the question below.\n"
+#~ "\n"
+#~ "%2$s"
+#~ msgstr ""
+#~ "Richiesta di autenticazione da %1$s\n"
+#~ "\n"
+#~ "Il contatto con cui stai chattando sta provando a verificare la tua "
+#~ "identità, facendo la domanda che trovi qui sotto.\n"
+#~ "\n"
+#~ "%2$s"
+
+#~ msgid "Could not verify this user's identify."
+#~ msgstr "Non posso verificare l'identità dell'utente."
+
+#~ msgid "Exchanging private key with contact."
+#~ msgstr "Scambio la chiave privata col contatto."
+
+#~ msgid ""
+#~ "Your messages are now encrypted but your contact's identity has not been "
+#~ "verified."
+#~ msgstr ""
+#~ "I tuoi messaggi sono ora criptati ma l'identità del tuo contatto non è "
+#~ "verificata."
+
+#~ msgid "Your contact's identify has been verified."
+#~ msgstr "L'identità del contatto è verificata."
+
+#~ msgid ""
+#~ "Your contact has ended encryption on their end, you should do the same."
+#~ msgstr ""
+#~ "Il tuo contatto la chiuso la criptazione dalla sua parte, dovresti fare "
+#~ "lo stesso."
+
+#~ msgid "Your message could not be sent"
+#~ msgstr "Il tuo messaggio non può essere spedito"
+
+#~ msgid "We received an unencrypted message"
+#~ msgstr "Abbiamo ricevuto un messaggio non criptato"
+
+#~ msgid "We received an unreadable encrypted message"
+#~ msgstr "Abbiamo ricevuto un messaggio criptato non leggibile"
+
+#~ msgid ""
+#~ "Here are the fingerprints, please confirm them with %1$s, outside of this "
+#~ "chat.\n"
+#~ "\n"
+#~ "Fingerprint for you, %2$s: %3$s\n"
+#~ "\n"
+#~ "Fingerprint for %1$s: %4$s\n"
+#~ "\n"
+#~ "If you have confirmed that the fingerprints match, click OK, otherwise "
+#~ "click Cancel."
+#~ msgstr ""
+#~ "Qui ci sono le impronte, confermale con %1$s, fuori da questa chat.\n"
+#~ "\n"
+#~ "L'impronta per te, %2$s: %3$s\n"
+#~ "\n"
+#~ "L'impronta per %1$s: %4$s\n"
+#~ "\n"
+#~ "Se hai confermato che le impronte corrispondono, clicca su OK, altrimenti "
+#~ "clicca su Annulla."
+
+#~ msgid ""
+#~ "You will be prompted to provide a security question and then an answer to "
+#~ "that question.\n"
+#~ "\n"
+#~ "Your contact will then be prompted the same question and if they type the "
+#~ "exact same answer (case sensitive), their identity will be verified."
+#~ msgstr ""
+#~ "Ti verrà chiesto di inserire una domanda di sicurezza e una risposta a "
+#~ "questa domanda.\n"
+#~ "\n"
+#~ "Al tuo contatto verrà richiesta la stessa domanda e se lui digita la "
+#~ "stessa identica risposta (sensibile alle maiuscole), la sua identità "
+#~ "verrà verificata."
+
+#~ msgid "What is your security question?"
+#~ msgstr "Qual è la tua domanda di sicurezza?"
+
+#~ msgid "What is the answer to the security question?"
+#~ msgstr "Qual è la risposta alla domanda di sicurezza?"
+
+#~ msgid "Invalid authentication scheme provided"
+#~ msgstr "Schema di autenticazione non valido"
+
+#~ msgid ""
+#~ "Your messages are not encrypted. Click here to enable OTR encryption."
+#~ msgstr ""
+#~ "I tuoi messaggi non sono criptati. Clicca qui per attivare OTR encryption."
+
+#~ msgid "Your messages are encrypted, but your contact has not been verified."
+#~ msgstr "I tuoi messaggi sono criptati ma il tuo contatto non è verificato."
+
+#~ msgid "Your messages are encrypted and your contact verified."
+#~ msgstr "Il tuoi messaggi sono criptati e il tuo contatto verificato."
+
+#~ msgid ""
+#~ "Your contact has closed their end of the private session, you should do "
+#~ "the same"
+#~ msgstr ""
+#~ "Il tuo contatto ha chiuso la sua sessione privata, dovresti fare lo stesso"
+
+#~ msgid "Refresh encrypted conversation"
+#~ msgstr "Aggiorna conversazione criptata"
+
+#~ msgid "Start encrypted conversation"
+#~ msgstr "Inizio conversazione criptata"
+
+#~ msgid "Verify with SMP"
+#~ msgstr "Verifica con SMP"
+
+#~ msgid "What's this?"
+#~ msgstr "Che cos'è?"
+
+#~ msgid "unencrypted"
+#~ msgstr "non criptato"
+
+#~ msgid "unverified"
+#~ msgstr "non verificato"
+
+#~ msgid "verified"
+#~ msgstr "verificato"
+
+#~ msgid "finished"
+#~ msgstr "finito"
+
+#~ msgid "Error: could not execute the command"
+#~ msgstr "Errore: impossibile eseguire il comando"
+
+#~ msgid "Are you sure you want to clear the messages from this room?"
+#~ msgstr "Sei sicuro di voler pulire i messaggi da questa stanza?"
+
+#~ msgid "Login"
+#~ msgstr "Entra"
+
+#~ msgid "Click here to write a custom status message"
+#~ msgstr "Clicca qui per scrivere un messaggio di stato personalizzato"
+
+#~ msgid "Click to add new chat contacts"
+#~ msgstr "Clicca per aggiungere nuovi contatti alla chat"
+
+#~ msgid "Room name"
+#~ msgstr "Nome stanza"
+
+#~ msgid "Rooms"
+#~ msgstr "Stanze"
+
+#~ msgid ""
+#~ "A very large message has been received. This might be due to an attack "
+#~ "meant to degrade the chat performance. Output has been shortened."
+#~ msgstr ""
+#~ "Un grande messaggio è stato ricevuto. Questo potrebbe essere dovuto ad un "
+#~ "attacco destinato a degradare le performance della chat. L'output è stato "
+#~ "accorciato."
+
+#~ msgid "You are about to invite %1$s to the chat room \"%2$s\". "
+#~ msgstr "Stai per invitare %1$s nella stanza \"%2$s\". "
+
+#~ msgid "No rooms on %1$s"
+#~ msgstr "Nessuna stanza su %1$s"
+
+#~ msgid " has left the room. \""
+#~ msgstr " ha lasciato la stanza. \""
+
+#~ msgid " has joined the room. \""
+#~ msgstr " è entrato nella stanza. \""
+
+#~ msgid "Unsecured"
+#~ msgstr "Non Sicura"
+
+#~ msgid "Please enter your password"
+#~ msgstr "Inserisci la tua password"
+
+#~ msgid "The reason given is: \"%1$s \""
+#~ msgstr "La ragione data è: \"%1$s\""
+
+#~ msgid "Close this box"
+#~ msgstr "Chiudi questo box"
+
+#~ msgid "Account Registration"
+#~ msgstr "Registrazione dell'account"
+
+#~ msgid "Sign in"
+#~ msgstr "Accesso"
+
+#~ msgid "Requesting a registration form from the XMPP server"
+#~ msgstr "Sto richiedendo un modulo di registrazione al server XMPP"
+
+#~ msgid "Reconnecting"
+#~ msgstr "Riconnessione"
+
+#~ msgid "Connection error"
+#~ msgstr "Errore di connessione"
+
+#~ msgid "Authenticating"
+#~ msgstr "Autenticazione in corso"
+
+#~ msgid "Authentication Failed"
+#~ msgstr "Autenticazione fallita"
+
+#~ msgid "Connection failed"
+#~ msgstr "Errore di connessione"
+
+#~ msgid "An error occurred while connecting to the chat server: "
+#~ msgstr "Si è verificato un errore durante la connessione al server. "
+
+#~ msgid "Error: the \""
+#~ msgstr "Errore: il \""
+
+#~ msgid "The reason given is: \""
+#~ msgstr "La ragione data è: \""
+
+#~ msgid "Click to mention "
+#~ msgstr "Clicca per citare "
+
+#~ msgid "Return"
+#~ msgstr "Ritorna"
+
+#~ msgid "The reason given is: <em>\"%1$s\"</em>."
+#~ msgstr "Il motivo indicato è: <em>\"%1$s\"</em>."
+
+#~ msgid "Minimize this box"
+#~ msgstr "Riduci questo box"
+
+#~ msgid "Attempting to reconnect"
+#~ msgstr "Tentativo di riconnessione"
+
+#~ msgid "Your nickname is already taken"
+#~ msgstr "Il tuo soprannome è già utilizzato"
+
+#~ msgid "Contact username"
+#~ msgstr "Nome utente del contatto"
+
+#~ msgid "Online Contacts"
+#~ msgstr "Contatti in linea"
+
+#~ msgid "Disconnecting"
+#~ msgstr "Disconnessione in corso"
+
+#~ msgid "BOSH Service URL:"
+#~ msgstr "Indirizzo servizio BOSH:"
+
+#~ msgid "Connected"
+#~ msgstr "Connesso"
+
+#~ msgid "Attached"
+#~ msgstr "Allegato"

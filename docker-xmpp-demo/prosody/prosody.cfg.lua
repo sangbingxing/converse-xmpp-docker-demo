@@ -1,0 +1,63 @@
+admins = {}
+plugin_paths = { "/modules" }
+
+modules_enabled = {
+    "roster";
+    "saslauth";
+    "tls";
+    "disco";
+    "private";
+    "vcard4";
+    "vcard_legacy";
+    "version";
+    "uptime";
+    "time";
+    "ping";
+    "pep";
+    "register";
+    "mam";
+    "carbons";
+    "smacks";
+    "csi_simple";
+    "bosh";
+    "websocket";
+    "http_files";
+}
+
+modules_disabled = {
+    "s2s";
+}
+
+allow_registration = false
+c2s_require_encryption = false
+s2s_require_encryption = false
+consider_bosh_secure = false
+authentication = "internal_hashed"
+storage = "internal"
+archive_expires_after = "7d"
+
+http_ports = { 5280 }
+http_interfaces = { "0.0.0.0" }
+http_host = "localhost"
+
+cross_domain_bosh = true
+cross_domain_websocket = true
+
+log = {
+    info = "*console";
+    error = "*console";
+}
+
+VirtualHost "chat.localhost"
+    modules_enabled = {
+        "stream_bot";
+    }
+
+Component "conference.chat.localhost" "muc"
+    restrict_room_creation = false
+    muc_room_locking = false
+    muc_room_default_public = true
+
+Component "upload.chat.localhost" "http_upload"
+    http_external_url = "http://localhost:15280"
+    http_upload_file_size_limit = 10485760

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>XMPP 本地联调（Converse.js）</title>
+    <link rel="stylesheet" href="https://cdn.conversejs.org/dist/converse.min.css" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="https://cdn.conversejs.org/3rdparty/libsignal-protocol.min.js"></script>
+    <script src="https://cdn.conversejs.org/dist/converse.min.js"></script>
+</head>
+<body>
+    <header class="topbar">
+        <h1>Converse.js + Prosody 本地验证环境</h1>
+        <div class="tips">
+            <span>账号：`alice@chat.localhost / alice123`、`bob@chat.localhost / bob123`</span>
+            <span>机器人：`bot@chat.localhost / bot123`（会动态提示 + 流式回复）</span>
+            <span>群聊：`lobby@conference.chat.localhost`</span>
+        </div>
+    </header>
+
+    <div id="stream-indicator" class="stream-indicator hidden">机器人正在回复<span class="dots"></span></div>
+
+    <script>
+        converse.initialize({
+            singleton: false,
+            view_mode: 'fullscreen',
+            loglevel: 'debug',
+            locale: 'zh',
+            authentication: 'login',
+            auto_login: false,
+            discover_connection_methods: false,
+            websocket_url: 'ws://localhost:15280/xmpp-websocket',
+            bosh_service_url: 'http://localhost:15280/http-bind',
+            jid: 'alice@chat.localhost',
+            password: 'alice123',
+            show_controlbox_by_default: true,
+            allow_non_roster_messaging: true,
+            auto_join_rooms: ['lobby@conference.chat.localhost'],
+            muc_domain: 'conference.chat.localhost'
+        });
+    </script>
+    <script src="./stream-ui.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+return {
+	["server_key"] = "06da6ca6f0217d55efb9195c2626316f68b37a55";
+	["stored_key"] = "b291fda6cea06fcbdb27dd6c75d794856d84840a";
+	["iteration_count"] = 4096;
+	["salt"] = "af424025-a8bd-49e5-968a-5db910031d09";
+};
