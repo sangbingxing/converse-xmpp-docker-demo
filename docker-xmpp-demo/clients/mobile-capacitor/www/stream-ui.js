@@ -19,30 +19,28 @@
     function checkMessageTexts() {
         const items = document.querySelectorAll('.chat-msg__text');
         items.forEach((element) => {
-            const text = (element.textContent || '').trim();
-            if (!text) {
+            const rawText = (element.textContent || '').trim();
+            if (!rawText || element.dataset.processedText === rawText) {
                 return;
             }
 
-            if (element.dataset.lastProcessedText === text) {
-                return;
-            }
-
-            let processedText = text;
-            if (processedText.startsWith('[stream]') || processedText.startsWith('[stream_done]')) {
+            let text = rawText;
+            if (text.startsWith('[stream]') || text.startsWith('[stream_done]')) {
                 showIndicator();
-                processedText = processedText
+                text = text
                     .replace(/^\[stream\]/, '')
                     .replace(/^\[stream_done\]/, '')
                     .trim();
-                element.textContent = processedText;
+                element.textContent = text;
             }
 
-            const urlMatch = processedText.match(/https?:\/\/[^\s]+/i);
-            const imageUrl = urlMatch ? urlMatch[0] : null;
-            const isImage = imageUrl && /\.(png|jpe?g|gif|webp|bmp|svg|heic|avif)(\?.*)?$/i.test(imageUrl);
+            const anchor = element.querySelector('a[href]');
+            const anchorUrl = anchor ? anchor.getAttribute('href') : null;
+            const urlMatch = text.match(/https?:\/\/[^\s]+/i);
+            const imageUrl = anchorUrl || (urlMatch ? urlMatch[0] : null);
+            const isImageUrl = imageUrl && /\.(png|jpe?g|gif|webp|bmp|svg|heic|avif)(\?.*)?$/i.test(imageUrl);
 
-            if (isImage) {
+            if (isImageUrl) {
                 element.textContent = '';
 
                 const image = document.createElement('img');
@@ -65,7 +63,7 @@
                 element.appendChild(link);
             }
 
-            element.dataset.lastProcessedText = text;
+            element.dataset.processedText = rawText;
         });
     }
 
@@ -74,4 +72,7 @@
         childList: true,
         subtree: true,
     });
+
+    checkMessageTexts();
+    window.setInterval(checkMessageTexts, 1500);
 })();

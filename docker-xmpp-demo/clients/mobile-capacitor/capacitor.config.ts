@@ -6,6 +6,10 @@ const config: CapacitorConfig = {
     appId: 'io.sangbingxing.xmppmobile',
     appName: 'xmpp-mobile',
     webDir: 'www',
+    server: {
+        androidScheme: 'http',
+        cleartext: true,
+    },
 };
 
 if (process.env.MOBILE_WEB_URL) {
